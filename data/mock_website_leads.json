@@ -1,0 +1,248 @@
+{
+  "description": "SoloForge Website Lead Processor — Form submissions from contact page with enrichment and scoring",
+  "raw_form_submissions": [
+    {
+      "submission_id": "form-001",
+      "submitted_at": "2026-02-26T13:22:00Z",
+      "form_fields": {
+        "name": "Raj Patel",
+        "email": "raj@cloudnova.dev",
+        "company": "CloudNova",
+        "message": "We're building a multi-tenant SaaS platform for property management and need help designing the backend architecture. We're targeting a launch in Q3 2026 and have a budget of $40K-$60K for the initial build. Our team of 3 junior devs needs a senior architect to lead the effort. Currently evaluating AWS vs GCP. Would love to schedule a discovery call."
+      },
+      "page_url": "https://mysolobusiness.com/contact",
+      "referrer": "https://www.google.com/search?q=freelance+saas+architect",
+      "utm_source": "google",
+      "utm_medium": "organic"
+    },
+    {
+      "submission_id": "form-002",
+      "submitted_at": "2026-02-25T10:05:00Z",
+      "form_fields": {
+        "name": "Aisha Mbeki",
+        "email": "aisha@healthpulse.africa",
+        "company": "HealthPulse Africa",
+        "message": "Hi! I'm looking for a developer to help us build a telemedicine platform for rural clinics in Kenya. We received a grant and need to deliver the first version by June. This is a social impact project so budget is tight but we have $25K allocated. Regulatory compliance (HIPAA-equivalent for Kenya) is critical."
+      },
+      "page_url": "https://mysolobusiness.com/contact",
+      "referrer": "https://linkedin.com",
+      "utm_source": "linkedin",
+      "utm_medium": "social"
+    },
+    {
+      "submission_id": "form-003",
+      "submitted_at": "2026-02-24T17:45:00Z",
+      "form_fields": {
+        "name": "Tom Bradley",
+        "email": "tom@bradleyfarms.com",
+        "company": null,
+        "message": "Just looking around. Might need a website someday."
+      },
+      "page_url": "https://mysolobusiness.com/contact",
+      "referrer": null,
+      "utm_source": null,
+      "utm_medium": null
+    },
+    {
+      "submission_id": "form-004",
+      "submitted_at": "2026-02-27T09:30:00Z",
+      "form_fields": {
+        "name": "Lisa Nakamura",
+        "email": "lisa.nakamura@finedge.io",
+        "company": "FinEdge",
+        "message": "We need to migrate our legacy Python monolith to microservices. The system processes $2M in daily transactions and we can't afford downtime. Our CTO asked me to reach out — we want someone who's done this before. Timeline is 6 months. Happy to discuss budget on a call."
+      },
+      "page_url": "https://mysolobusiness.com/services",
+      "referrer": "https://dev.to/mysolobusiness/migrating-monoliths",
+      "utm_source": "dev.to",
+      "utm_medium": "referral"
+    },
+    {
+      "submission_id": "form-005",
+      "submitted_at": "2026-02-22T12:15:00Z",
+      "form_fields": {
+        "name": "Carlos Reyes",
+        "email": "carlos@shopflow.mx",
+        "company": "ShopFlow",
+        "message": "We're an e-commerce platform in Mexico serving 200+ merchants. We need help integrating a new payment gateway and optimizing checkout flow. Deadline is end of April."
+      },
+      "page_url": "https://mysolobusiness.com/contact",
+      "referrer": "https://twitter.com",
+      "utm_source": "twitter",
+      "utm_medium": "social"
+    }
+  ],
+  "processed_leads": [
+    {
+      "lead_id": "sf-web-001",
+      "source": "website",
+      "timestamp": "2026-02-26T13:22:00Z",
+      "contact": {
+        "name": "Raj Patel",
+        "email": "raj@cloudnova.dev",
+        "linkedin_url": "https://linkedin.com/in/rajpatel-cloudnova",
+        "company": "CloudNova",
+        "title": "CTO & Co-Founder"
+      },
+      "raw_message": "We're building a multi-tenant SaaS platform for property management and need help designing the backend architecture. We're targeting a launch in Q3 2026 and have a budget of $40K-$60K for the initial build. Our team of 3 junior devs needs a senior architect to lead the effort. Currently evaluating AWS vs GCP. Would love to schedule a discovery call.",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "propose",
+      "enrichment": {
+        "linkedin_found": true,
+        "company_website": "https://cloudnova.dev",
+        "company_size": 12,
+        "industry": "PropTech / SaaS",
+        "budget_tier": "MID ($5K-$25K)",
+        "budget_override": "$40K-$60K stated directly — exceeds MID tier, classify as HIGH",
+        "title_bonus": "+2 (CTO/Co-Founder is C-suite)",
+        "scoring_breakdown": {
+          "base": 0,
+          "detailed_message_specific_project": 4,
+          "mentions_timeline": 2,
+          "mentions_budget": 3,
+          "c_suite_bonus": 2,
+          "total_raw": 11,
+          "capped_score": 10
+        }
+      }
+    },
+    {
+      "lead_id": "sf-web-002",
+      "source": "website",
+      "timestamp": "2026-02-25T10:05:00Z",
+      "contact": {
+        "name": "Aisha Mbeki",
+        "email": "aisha@healthpulse.africa",
+        "linkedin_url": "https://linkedin.com/in/aisha-mbeki",
+        "company": "HealthPulse Africa",
+        "title": "Founder & CEO"
+      },
+      "raw_message": "Hi! I'm looking for a developer to help us build a telemedicine platform for rural clinics in Kenya. We received a grant and need to deliver the first version by June. This is a social impact project so budget is tight but we have $25K allocated. Regulatory compliance (HIPAA-equivalent for Kenya) is critical.",
+      "intent_score": 9,
+      "lead_type": "hot",
+      "action": "propose",
+      "enrichment": {
+        "linkedin_found": true,
+        "company_website": "https://healthpulse.africa",
+        "company_size": 8,
+        "industry": "HealthTech / Social Impact",
+        "budget_tier": "LOW ($1K-$5K)",
+        "budget_override": "$25K stated directly — exceeds LOW tier, classify as MID",
+        "title_bonus": "+2 (Founder/CEO is C-suite)",
+        "scoring_breakdown": {
+          "base": 0,
+          "detailed_message_specific_project": 4,
+          "mentions_timeline": 2,
+          "mentions_budget": 3,
+          "c_suite_bonus": 2,
+          "total_raw": 11,
+          "capped_score": 10,
+          "manual_adjustment": -1,
+          "adjustment_reason": "Grant-funded with tight budget — slightly lower conversion likelihood"
+        },
+        "notes": "Grant-funded project. Fixed budget, social impact angle. Regulatory complexity (HIPAA-equivalent) adds scope risk."
+      }
+    },
+    {
+      "lead_id": "sf-web-003",
+      "source": "website",
+      "timestamp": "2026-02-24T17:45:00Z",
+      "contact": {
+        "name": "Tom Bradley",
+        "email": "tom@bradleyfarms.com",
+        "linkedin_url": null,
+        "company": null,
+        "title": null
+      },
+      "raw_message": "Just looking around. Might need a website someday.",
+      "intent_score": 1,
+      "lead_type": "cold",
+      "action": "disqualify",
+      "enrichment": {
+        "linkedin_found": false,
+        "company_website": null,
+        "company_size": null,
+        "industry": null,
+        "budget_tier": null,
+        "title_bonus": 0,
+        "scoring_breakdown": {
+          "base": 0,
+          "detailed_message_specific_project": 0,
+          "mentions_timeline": 0,
+          "mentions_budget": 0,
+          "vague_browsing_penalty": -3,
+          "total_raw": -3,
+          "capped_score": 1
+        }
+      }
+    },
+    {
+      "lead_id": "sf-web-004",
+      "source": "website",
+      "timestamp": "2026-02-27T09:30:00Z",
+      "contact": {
+        "name": "Lisa Nakamura",
+        "email": "lisa.nakamura@finedge.io",
+        "linkedin_url": "https://linkedin.com/in/lisa-nakamura-finedge",
+        "company": "FinEdge",
+        "title": "Head of Engineering"
+      },
+      "raw_message": "We need to migrate our legacy Python monolith to microservices. The system processes $2M in daily transactions and we can't afford downtime. Our CTO asked me to reach out — we want someone who's done this before. Timeline is 6 months. Happy to discuss budget on a call.",
+      "intent_score": 8,
+      "lead_type": "hot",
+      "action": "propose",
+      "enrichment": {
+        "linkedin_found": true,
+        "company_website": "https://finedge.io",
+        "company_size": 85,
+        "industry": "FinTech",
+        "budget_tier": "MID ($5K-$25K)",
+        "budget_override": "$2M daily transactions + 6 month timeline implies HIGH budget engagement",
+        "title_bonus": 0,
+        "scoring_breakdown": {
+          "base": 0,
+          "detailed_message_specific_project": 4,
+          "mentions_timeline": 2,
+          "mentions_budget": 0,
+          "total_raw": 6,
+          "adjusted_score": 8,
+          "adjustment_reason": "CTO-referred, mission-critical system ($2M/day), 6-month commitment — manually boosted"
+        }
+      }
+    },
+    {
+      "lead_id": "sf-web-005",
+      "source": "website",
+      "timestamp": "2026-02-22T12:15:00Z",
+      "contact": {
+        "name": "Carlos Reyes",
+        "email": "carlos@shopflow.mx",
+        "linkedin_url": "https://linkedin.com/in/carlos-reyes-shopflow",
+        "company": "ShopFlow",
+        "title": "VP of Engineering"
+      },
+      "raw_message": "We're an e-commerce platform in Mexico serving 200+ merchants. We need help integrating a new payment gateway and optimizing checkout flow. Deadline is end of April.",
+      "intent_score": 8,
+      "lead_type": "hot",
+      "action": "propose",
+      "enrichment": {
+        "linkedin_found": true,
+        "company_website": "https://shopflow.mx",
+        "company_size": 45,
+        "industry": "E-commerce / Payments",
+        "budget_tier": "MID ($5K-$25K)",
+        "title_bonus": "+2 (VP-level)",
+        "scoring_breakdown": {
+          "base": 0,
+          "detailed_message_specific_project": 4,
+          "mentions_timeline": 2,
+          "mentions_budget": 0,
+          "vp_bonus": 2,
+          "total_raw": 8,
+          "capped_score": 8
+        }
+      }
+    }
+  ]
+}

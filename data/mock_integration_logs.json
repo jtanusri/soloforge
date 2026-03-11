@@ -1,0 +1,1302 @@
+{
+  "description": "Mock integration logs from Composio, Skyfire, and Snowflake — what each tool returns during a full pipeline run. These match the exact _run_mock() response shapes from the tool source code.",
+  "version": "1.0",
+  "generated_for": "SoloForge pipeline validation and dashboard testing",
+  "pipeline_run_id": "run_20260228_demo_001",
+  "pipeline_started_at": "2026-02-28T10:00:00Z",
+
+  "composio_logs": {
+    "description": "Logs from Composio-backed research tools: LinkedIn Search, Gmail Search, Web Search. Used by the Lead Researcher agent (WS1) to build dossiers.",
+
+    "linkedin_search": [
+      {
+        "tool": "linkedin_search",
+        "call_id": "composio_li_001",
+        "timestamp": "2026-02-28T10:01:12Z",
+        "input": { "query": "Priya Sharma TechFusion" },
+        "lead_context": "HOT LEAD — New business, Priya Sharma CTO at TechFusion",
+        "response": {
+          "name": "Priya Sharma",
+          "headline": "CTO at TechFusion | Building AI-native enterprise middleware",
+          "company": "TechFusion",
+          "location": "Austin, Texas",
+          "industry": "Enterprise AI / Middleware",
+          "connections": 3412,
+          "about": "Priya is a seasoned engineering leader with 15+ years of experience in distributed systems and microservices. Previously at AWS (Principal Engineer), Confluent, and two YC-backed startups. Led the architecture of TechFusion's real-time data mesh platform.",
+          "recent_posts": [
+            "Thrilled to announce our Series B — $18M to accelerate our enterprise platform!",
+            "Microservices migration is NOT just splitting the monolith. It's rethinking bounded contexts.",
+            "Hiring senior backend architects — we're scaling fast. DM me."
+          ],
+          "experience": [
+            { "role": "CTO", "company": "TechFusion", "years": "2023-present" },
+            { "role": "Principal Engineer", "company": "AWS", "years": "2019-2023" },
+            { "role": "Staff Engineer", "company": "Confluent", "years": "2016-2019" }
+          ],
+          "skills": ["Microservices", "Kubernetes", "System Architecture", "Kafka", "Team Leadership"],
+          "profile_url": "https://linkedin.com/in/priyasharma",
+          "source": "linkedin_mock"
+        },
+        "latency_ms": 340,
+        "status": "success"
+      },
+      {
+        "tool": "linkedin_search",
+        "call_id": "composio_li_002",
+        "timestamp": "2026-02-28T10:05:45Z",
+        "input": { "query": "David Park Summit Ventures" },
+        "lead_context": "HOT LEAD — Urgent, David Park Partner at Summit Ventures",
+        "response": {
+          "name": "David Park",
+          "headline": "Partner at Summit Ventures | Fintech & Developer Tools",
+          "company": "Summit Ventures",
+          "location": "New York, NY",
+          "industry": "Venture Capital / Fintech",
+          "connections": 5891,
+          "about": "David is a Partner at Summit Ventures managing $200M across fintech and developer infrastructure. Previously co-founded a payments startup (acquired by Square). Board seats at 6 portfolio companies.",
+          "recent_posts": [
+            "Our portfolio company just hit $10M ARR in 18 months. The power of developer-first GTM.",
+            "Looking for a senior engineer who can join our Series A portfolio company by Friday. Premium rates. DM me.",
+            "Fintech infrastructure is the next trillion-dollar market. Here's why."
+          ],
+          "experience": [
+            { "role": "Partner", "company": "Summit Ventures", "years": "2020-present" },
+            { "role": "Co-founder & CTO", "company": "PayStream (acq. Square)", "years": "2016-2020" },
+            { "role": "Senior Engineer", "company": "Stripe", "years": "2013-2016" }
+          ],
+          "skills": ["Venture Capital", "Fintech", "Payments", "Due Diligence", "Board Governance"],
+          "profile_url": "https://linkedin.com/in/davidpark",
+          "source": "linkedin_mock"
+        },
+        "latency_ms": 290,
+        "status": "success"
+      },
+      {
+        "tool": "linkedin_search",
+        "call_id": "composio_li_003",
+        "timestamp": "2026-02-28T10:12:30Z",
+        "input": { "query": "Emily Watson GreenVine" },
+        "lead_context": "WARM LEAD — Solo founder, small scope consulting",
+        "response": {
+          "name": "Emily Watson",
+          "headline": "Founder at GreenVine | Sustainable marketplace for local produce",
+          "company": "GreenVine",
+          "location": "Portland, OR",
+          "industry": "AgTech / Marketplace",
+          "connections": 487,
+          "about": "Emily is building GreenVine, a marketplace connecting local farms with restaurants and consumers. Solo founder bootstrapping with $50K in revenue. Looking for technical guidance on API architecture.",
+          "recent_posts": [
+            "Just onboarded our 50th farm partner! 🌱",
+            "Any recommendations for API architecture consultants? Need help scaling our platform."
+          ],
+          "experience": [
+            { "role": "Founder & CEO", "company": "GreenVine", "years": "2024-present" },
+            { "role": "Product Manager", "company": "Instacart", "years": "2021-2024" }
+          ],
+          "skills": ["Product Management", "Marketplace", "Sustainability"],
+          "profile_url": "https://linkedin.com/in/emilywatson",
+          "source": "linkedin_mock"
+        },
+        "latency_ms": 310,
+        "status": "success"
+      },
+      {
+        "tool": "linkedin_search",
+        "call_id": "composio_li_004",
+        "timestamp": "2026-02-28T10:18:00Z",
+        "input": { "query": "Tom Bradley" },
+        "lead_context": "COLD LEAD — Disqualify, no specific need",
+        "response": {
+          "name": "Tom Bradley",
+          "headline": "Owner at Bradley Farms",
+          "company": "Bradley Farms",
+          "location": "Rural Iowa",
+          "industry": "Agriculture",
+          "connections": 89,
+          "about": "Tom runs a family farm in Iowa. Interested in technology but no specific tech background.",
+          "recent_posts": [],
+          "experience": [
+            { "role": "Owner", "company": "Bradley Farms", "years": "2005-present" }
+          ],
+          "skills": ["Agriculture", "Farm Management"],
+          "profile_url": "https://linkedin.com/in/tombradley",
+          "source": "linkedin_mock"
+        },
+        "latency_ms": 280,
+        "status": "success"
+      },
+      {
+        "tool": "linkedin_search",
+        "call_id": "composio_li_005",
+        "timestamp": "2026-02-28T10:25:15Z",
+        "input": { "query": "Raj Patel CloudNova" },
+        "lead_context": "WEBSITE LEAD — High intent, CTO at CloudNova",
+        "response": {
+          "name": "Raj Patel",
+          "headline": "CTO at CloudNova | Ex-Zillow | Multi-tenant SaaS for PropTech",
+          "company": "CloudNova",
+          "location": "Seattle, WA",
+          "industry": "PropTech / SaaS",
+          "connections": 2103,
+          "about": "Raj is building CloudNova, a multi-tenant SaaS platform for property management. Previously Staff Engineer at Zillow where he led the multi-tenant architecture migration. Raised $2.5M seed round in 2025.",
+          "recent_posts": [
+            "We just closed our $2.5M seed round! Time to build the future of property management.",
+            "Multi-tenant architecture decisions that will make or break your SaaS startup.",
+            "Hiring: Backend architect who's done multi-tenant at scale. 12 person team, big ambitions."
+          ],
+          "experience": [
+            { "role": "CTO & Co-founder", "company": "CloudNova", "years": "2024-present" },
+            { "role": "Staff Engineer", "company": "Zillow", "years": "2020-2024" },
+            { "role": "Senior Engineer", "company": "Redfin", "years": "2017-2020" }
+          ],
+          "skills": ["Multi-tenant Architecture", "Python", "PostgreSQL", "Kubernetes", "System Design"],
+          "profile_url": "https://linkedin.com/in/rajpatel",
+          "source": "linkedin_mock"
+        },
+        "latency_ms": 325,
+        "status": "success"
+      },
+      {
+        "tool": "linkedin_search",
+        "call_id": "composio_li_006",
+        "timestamp": "2026-02-28T10:32:00Z",
+        "input": { "query": "Anna Kozlov SecureNet" },
+        "lead_context": "LINKEDIN LEAD — Referral, VP of Eng at SecureNet",
+        "response": {
+          "name": "Anna Kozlov",
+          "headline": "VP of Engineering at SecureNet | Ex-CrowdStrike, NSA | API Security",
+          "company": "SecureNet",
+          "location": "Washington, DC",
+          "industry": "Cybersecurity / API Security",
+          "connections": 4250,
+          "about": "Anna leads engineering at SecureNet, a Gartner Cool Vendor in API security. Previously at CrowdStrike (Director of Engineering) and NSA (Cyber Operations). Series C company ($75M raised). Focused on API gateway design and zero-trust architecture.",
+          "recent_posts": [
+            "SecureNet named Gartner Cool Vendor 2025! Proud of this incredible team.",
+            "API security is not an afterthought — it's the foundation. Here's our approach.",
+            "We're hiring across all engineering roles. Series C growth mode. Reach out!"
+          ],
+          "experience": [
+            { "role": "VP of Engineering", "company": "SecureNet", "years": "2022-present" },
+            { "role": "Director of Engineering", "company": "CrowdStrike", "years": "2018-2022" },
+            { "role": "Cyber Operations", "company": "NSA", "years": "2014-2018" }
+          ],
+          "skills": ["API Security", "Zero Trust", "Threat Modeling", "Engineering Leadership", "Compliance"],
+          "profile_url": "https://linkedin.com/in/annakozlov",
+          "source": "linkedin_mock"
+        },
+        "latency_ms": 350,
+        "status": "success"
+      }
+    ],
+
+    "gmail_search": [
+      {
+        "tool": "gmail_search",
+        "call_id": "composio_gm_001",
+        "timestamp": "2026-02-28T10:01:45Z",
+        "input": { "query": "priya@techfusion.ai" },
+        "lead_context": "Checking prior email history for Priya Sharma",
+        "response": {
+          "threads": [],
+          "total_results": 0,
+          "message": "No prior email history found for 'priya@techfusion.ai'",
+          "source": "gmail_mock"
+        },
+        "latency_ms": 180,
+        "status": "success",
+        "interpretation": "New contact — no prior relationship"
+      },
+      {
+        "tool": "gmail_search",
+        "call_id": "composio_gm_002",
+        "timestamp": "2026-02-28T10:06:10Z",
+        "input": { "query": "dpark@summitventures.vc" },
+        "lead_context": "Checking prior email history for David Park",
+        "response": {
+          "threads": [],
+          "total_results": 0,
+          "message": "No prior email history found for 'dpark@summitventures.vc'",
+          "source": "gmail_mock"
+        },
+        "latency_ms": 165,
+        "status": "success",
+        "interpretation": "New contact — VC intermediary, no prior threads"
+      },
+      {
+        "tool": "gmail_search",
+        "call_id": "composio_gm_003",
+        "timestamp": "2026-02-28T10:13:00Z",
+        "input": { "query": "emily.w@greenvine.co" },
+        "lead_context": "Checking prior email history for Emily Watson",
+        "response": {
+          "threads": [
+            {
+              "subject": "Quick question about your services",
+              "date": "2025-12-10",
+              "snippet": "Hi, I found your profile on LinkedIn. I'm building a marketplace and could really use help with API architecture...",
+              "from": "emily.w@greenvine.co",
+              "labels": ["INBOX"]
+            }
+          ],
+          "total_results": 1,
+          "source": "gmail_mock"
+        },
+        "latency_ms": 195,
+        "status": "success",
+        "interpretation": "One prior inquiry — warm but not engaged yet"
+      },
+      {
+        "tool": "gmail_search",
+        "call_id": "composio_gm_004",
+        "timestamp": "2026-02-28T10:25:50Z",
+        "input": { "query": "marcus@cloudscale.ai" },
+        "lead_context": "Checking prior email history for Marcus Rodriguez (UPSELL)",
+        "response": {
+          "threads": [
+            {
+              "subject": "Re: Phase 1 ML Pipeline Completion",
+              "date": "2025-06-20",
+              "snippet": "Great working with you on the ML pipeline migration. The team is very happy with the results...",
+              "from": "marcus@cloudscale.ai",
+              "labels": ["INBOX", "IMPORTANT"]
+            },
+            {
+              "subject": "Invoice INV-002 Payment Confirmation",
+              "date": "2025-07-15",
+              "snippet": "Payment of $24,000 processed for ML Pipeline Architecture engagement. Thanks!",
+              "from": "marcus@cloudscale.ai",
+              "labels": ["INBOX"]
+            },
+            {
+              "subject": "Thinking about Phase 2",
+              "date": "2025-09-05",
+              "snippet": "Hey, our team has been talking about the inference layer. Would love to discuss a Phase 2 project...",
+              "from": "marcus@cloudscale.ai",
+              "labels": ["INBOX", "STARRED"]
+            }
+          ],
+          "total_results": 3,
+          "source": "gmail_mock"
+        },
+        "latency_ms": 210,
+        "status": "success",
+        "interpretation": "Past client — 3 threads showing completed work, payment, and Phase 2 interest"
+      },
+      {
+        "tool": "gmail_search",
+        "call_id": "composio_gm_005",
+        "timestamp": "2026-02-28T10:33:00Z",
+        "input": { "query": "lisa@edplatform.co" },
+        "lead_context": "Checking prior email history for Lisa Kim (UPSELL)",
+        "response": {
+          "threads": [
+            {
+              "subject": "Assessment Engine - Final Delivery",
+              "date": "2025-04-05",
+              "snippet": "Attached is the final assessment engine architecture. All tests passing, ready for production deployment...",
+              "from": "lisa@edplatform.co",
+              "labels": ["INBOX", "IMPORTANT"]
+            },
+            {
+              "subject": "Re: Invoice INV-004",
+              "date": "2025-04-28",
+              "snippet": "Payment sent! Thanks for the amazing work on the assessment engine. Will definitely reach out for future projects.",
+              "from": "lisa@edplatform.co",
+              "labels": ["INBOX"]
+            }
+          ],
+          "total_results": 2,
+          "source": "gmail_mock"
+        },
+        "latency_ms": 190,
+        "status": "success",
+        "interpretation": "Past client — completed assessment engine project, paid promptly, expressed future interest"
+      }
+    ],
+
+    "web_search": [
+      {
+        "tool": "web_search",
+        "call_id": "composio_ws_001",
+        "timestamp": "2026-02-28T10:02:20Z",
+        "input": { "query": "TechFusion AI Series B funding 2025" },
+        "lead_context": "Enriching Priya Sharma / TechFusion research",
+        "response": {
+          "results": [
+            {
+              "title": "TechFusion Raises $18M Series B to Scale AI Middleware Platform",
+              "url": "https://techcrunch.com/2025/11/01/techfusion-series-b/",
+              "snippet": "TechFusion announced an $18M Series B round led by Sequoia. The Austin-based startup plans to triple its engineering team and expand into microservices orchestration.",
+              "date": "2025-11-01"
+            },
+            {
+              "title": "TechFusion Named to Forbes Cloud 100 Rising Stars 2025",
+              "url": "https://www.forbes.com/cloud-100-rising-stars/techfusion/",
+              "snippet": "TechFusion, an AI-native middleware company, earned a spot on the Forbes Cloud 100 Rising Stars list for its innovative approach to enterprise integration.",
+              "date": "2025-10-15"
+            },
+            {
+              "title": "Why Microservices Migration Is the Next Big Enterprise Opportunity",
+              "url": "https://www.infoworld.com/article/microservices-migration-2026/",
+              "snippet": "Industry analysts estimate that 70% of Fortune 500 companies will undertake major microservices migrations by 2027, creating a $50B consulting market.",
+              "date": "2025-12-05"
+            }
+          ],
+          "total_results": 3,
+          "query": "TechFusion AI Series B funding 2025",
+          "source": "web_search_mock"
+        },
+        "latency_ms": 420,
+        "status": "success"
+      },
+      {
+        "tool": "web_search",
+        "call_id": "composio_ws_002",
+        "timestamp": "2026-02-28T10:06:45Z",
+        "input": { "query": "Summit Ventures fintech portfolio 2025" },
+        "lead_context": "Enriching David Park / Summit Ventures research",
+        "response": {
+          "results": [
+            {
+              "title": "Summit Ventures Closes $200M Fund III for Fintech and DevTools",
+              "url": "https://www.prnewswire.com/summit-ventures-fund-iii/",
+              "snippet": "Summit Ventures announced a $200M Fund III focused on fintech infrastructure, developer tools, and payments. The fund has already made 8 investments across Series A and B stages.",
+              "date": "2025-09-20"
+            },
+            {
+              "title": "Summit Ventures Portfolio Company Hits $10M ARR",
+              "url": "https://venturebeat.com/2025/12/summit-portfolio-arr/",
+              "snippet": "An unnamed Summit Ventures portfolio company in the fintech space reached $10M ARR in just 18 months, showcasing the fund's developer-first investment thesis.",
+              "date": "2025-12-15"
+            }
+          ],
+          "total_results": 2,
+          "query": "Summit Ventures fintech portfolio 2025",
+          "source": "web_search_mock"
+        },
+        "latency_ms": 380,
+        "status": "success"
+      },
+      {
+        "tool": "web_search",
+        "call_id": "composio_ws_003",
+        "timestamp": "2026-02-28T10:26:20Z",
+        "input": { "query": "CloudNova property management SaaS seed round" },
+        "lead_context": "Enriching Raj Patel / CloudNova research",
+        "response": {
+          "results": [
+            {
+              "title": "CloudNova Raises $2.5M Seed to Build Multi-Tenant PropTech Platform",
+              "url": "https://techcrunch.com/2025/08/cloudnova-seed/",
+              "snippet": "CloudNova, founded by ex-Zillow engineer Raj Patel, raised a $2.5M seed round from Y Combinator and First Round Capital. The company is building a multi-tenant SaaS platform for property management.",
+              "date": "2025-08-12"
+            },
+            {
+              "title": "10 PropTech Startups to Watch in 2026",
+              "url": "https://builtin.com/proptech-startups-2026",
+              "snippet": "CloudNova made the list for its innovative multi-tenant architecture approach. CEO Raj Patel's background at Zillow gives the company unique domain expertise in scalable property tech.",
+              "date": "2026-01-10"
+            },
+            {
+              "title": "CloudNova Hiring 12 Engineers for Q3 2026 Launch",
+              "url": "https://www.linkedin.com/company/cloudnova/jobs",
+              "snippet": "CloudNova posted 12 engineering roles including a backend architect for their multi-tenant platform. Target launch: Q3 2026.",
+              "date": "2026-02-01"
+            }
+          ],
+          "total_results": 3,
+          "query": "CloudNova property management SaaS seed round",
+          "source": "web_search_mock"
+        },
+        "latency_ms": 395,
+        "status": "success"
+      },
+      {
+        "tool": "web_search",
+        "call_id": "composio_ws_004",
+        "timestamp": "2026-02-28T10:33:30Z",
+        "input": { "query": "SecureNet API security Gartner Cool Vendor Series C" },
+        "lead_context": "Enriching Anna Kozlov / SecureNet research",
+        "response": {
+          "results": [
+            {
+              "title": "SecureNet Named Gartner Cool Vendor in API Security 2025",
+              "url": "https://www.gartner.com/reviews/market/api-security/vendor/securenet",
+              "snippet": "SecureNet was recognized as a Gartner Cool Vendor for its innovative approach to API gateway security and zero-trust architecture. The Washington DC-based company serves 200+ enterprise clients.",
+              "date": "2025-10-20"
+            },
+            {
+              "title": "SecureNet Closes $75M Series C for API Security Platform",
+              "url": "https://techcrunch.com/2025/07/securenet-series-c/",
+              "snippet": "SecureNet raised $75M in Series C funding led by Andreessen Horowitz. The company plans to expand its API security audit capabilities and enter the government sector.",
+              "date": "2025-07-25"
+            }
+          ],
+          "total_results": 2,
+          "query": "SecureNet API security Gartner Cool Vendor Series C",
+          "source": "web_search_mock"
+        },
+        "latency_ms": 355,
+        "status": "success"
+      }
+    ]
+  },
+
+  "skyfire_logs": {
+    "description": "Logs from Skyfire payment tools: balance checks, invoice creation, invoice sending, status checks, and agent payments. Used by the Invoicer agent (WS3) and Revenue Analyst (WS4).",
+
+    "balance_checks": [
+      {
+        "tool": "skyfire_check_balance",
+        "call_id": "skyfire_bal_001",
+        "timestamp": "2026-02-28T10:00:05Z",
+        "context": "Initial balance check before pipeline starts",
+        "response": {
+          "balance": 10000.00,
+          "currency": "USD",
+          "budget_cap": 10.00,
+          "total_spent_this_session": 0.0,
+          "remaining_budget": 10.00,
+          "wallet_id": "sf_wallet_mock_demo",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 95,
+        "status": "success"
+      },
+      {
+        "tool": "skyfire_check_balance",
+        "call_id": "skyfire_bal_002",
+        "timestamp": "2026-02-28T10:45:00Z",
+        "context": "Mid-pipeline balance check after processing 3 leads",
+        "response": {
+          "balance": 9997.50,
+          "currency": "USD",
+          "budget_cap": 10.00,
+          "total_spent_this_session": 2.50,
+          "remaining_budget": 7.50,
+          "wallet_id": "sf_wallet_mock_demo",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 88,
+        "status": "success"
+      }
+    ],
+
+    "invoice_creation": [
+      {
+        "tool": "create_invoice",
+        "call_id": "skyfire_inv_001",
+        "timestamp": "2026-02-28T10:15:00Z",
+        "input": {
+          "client_email": "priya@techfusion.ai",
+          "client_name": "Priya Sharma",
+          "amount": 52000.00,
+          "description": "Fractional Architect — Microservices Migration for TechFusion. 3-6 month engagement. Includes architecture assessment, migration planning, implementation oversight, and team mentorship."
+        },
+        "lead_context": "HOT LEAD — Priya Sharma, CTO at TechFusion, Series B ($18M)",
+        "response": {
+          "invoice_id": "sf_inv_a1b2c3d4e5f67890",
+          "payment_token_id": "sf_tok_f0e1d2c3b4a59876",
+          "amount": 52000.00,
+          "currency": "USD",
+          "status": "draft",
+          "client_email": "priya@techfusion.ai",
+          "client_name": "Priya Sharma",
+          "description": "Fractional Architect — Microservices Migration for TechFusion. 3-6 month engagement. Includes architecture assessment, migration planning, implementation oversight, and team mentorship.",
+          "payment_url": "https://pay.skyfire.xyz/sf_tok_f0e1d2c3b4a59876",
+          "created_at": "2026-02-28T10:15:00.450Z",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 320,
+        "status": "success",
+        "note": "Awaiting human approval before sending"
+      },
+      {
+        "tool": "create_invoice",
+        "call_id": "skyfire_inv_002",
+        "timestamp": "2026-02-28T10:22:00Z",
+        "input": {
+          "client_email": "dpark@summitventures.vc",
+          "client_name": "David Park",
+          "amount": 12000.00,
+          "description": "Senior Engineer Placement — Fintech Series A portfolio company. Fast-turnaround engagement, premium rate. 2-4 week sprint."
+        },
+        "lead_context": "HOT LEAD — David Park, Partner at Summit Ventures, urgent need",
+        "response": {
+          "invoice_id": "sf_inv_b2c3d4e5f6789012",
+          "payment_token_id": "sf_tok_e1d2c3b4a5987654",
+          "amount": 12000.00,
+          "currency": "USD",
+          "status": "draft",
+          "client_email": "dpark@summitventures.vc",
+          "client_name": "David Park",
+          "description": "Senior Engineer Placement — Fintech Series A portfolio company. Fast-turnaround engagement, premium rate. 2-4 week sprint.",
+          "payment_url": "https://pay.skyfire.xyz/sf_tok_e1d2c3b4a5987654",
+          "created_at": "2026-02-28T10:22:00.380Z",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 310,
+        "status": "success",
+        "note": "Expedited — awaiting human approval"
+      },
+      {
+        "tool": "create_invoice",
+        "call_id": "skyfire_inv_003",
+        "timestamp": "2026-02-28T10:38:00Z",
+        "input": {
+          "client_email": "marcus@cloudscale.ai",
+          "client_name": "Marcus Rodriguez",
+          "amount": 35000.00,
+          "description": "Phase 2 — ML Inference Re-Architecture for CloudScale AI. Includes inference layer design, model serving optimization, and production deployment. Bundled with outstanding balance collection ($12K from inv_007)."
+        },
+        "lead_context": "UPSELL — Marcus Rodriguez, past client, Phase 2 ML project, $30K-$40K budget",
+        "response": {
+          "invoice_id": "sf_inv_c3d4e5f678901234",
+          "payment_token_id": "sf_tok_d2c3b4a598765432",
+          "amount": 35000.00,
+          "currency": "USD",
+          "status": "draft",
+          "client_email": "marcus@cloudscale.ai",
+          "client_name": "Marcus Rodriguez",
+          "description": "Phase 2 — ML Inference Re-Architecture for CloudScale AI. Includes inference layer design, model serving optimization, and production deployment. Bundled with outstanding balance collection ($12K from inv_007).",
+          "payment_url": "https://pay.skyfire.xyz/sf_tok_d2c3b4a598765432",
+          "created_at": "2026-02-28T10:38:00.290Z",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 295,
+        "status": "success",
+        "note": "UPSELL invoice — includes mention of overdue $12K for collection bundling"
+      },
+      {
+        "tool": "create_invoice",
+        "call_id": "skyfire_inv_004",
+        "timestamp": "2026-02-28T10:42:00Z",
+        "input": {
+          "client_email": "lisa@edplatform.co",
+          "client_name": "Lisa Kim",
+          "amount": 45000.00,
+          "description": "Real-Time Collaboration Feature — EdPlatform Inc. 3-4 month engagement. Architecture design, WebSocket infrastructure, CRDT implementation, and production hardening. References success of prior Assessment Engine project."
+        },
+        "lead_context": "UPSELL — Lisa Kim, 3x expansion ($15K → $45K), Series A closed",
+        "response": {
+          "invoice_id": "sf_inv_d4e5f67890123456",
+          "payment_token_id": "sf_tok_c3b4a5987654321a",
+          "amount": 45000.00,
+          "currency": "USD",
+          "status": "draft",
+          "client_email": "lisa@edplatform.co",
+          "client_name": "Lisa Kim",
+          "description": "Real-Time Collaboration Feature — EdPlatform Inc. 3-4 month engagement. Architecture design, WebSocket infrastructure, CRDT implementation, and production hardening. References success of prior Assessment Engine project.",
+          "payment_url": "https://pay.skyfire.xyz/sf_tok_c3b4a5987654321a",
+          "created_at": "2026-02-28T10:42:00.340Z",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 305,
+        "status": "success",
+        "note": "3x UPSELL invoice — $15K previous engagement to $45K"
+      },
+      {
+        "tool": "create_invoice",
+        "call_id": "skyfire_inv_005",
+        "timestamp": "2026-02-28T10:48:00Z",
+        "input": {
+          "client_email": "raj@cloudnova.dev",
+          "client_name": "Raj Patel",
+          "amount": 50000.00,
+          "description": "Backend Architecture — Multi-Tenant SaaS Platform for CloudNova. Includes multi-tenancy design, database sharding strategy, API layer architecture, and mentorship for junior dev team. Target: Q3 2026 launch."
+        },
+        "lead_context": "WEBSITE LEAD — Raj Patel CTO at CloudNova, $40K-$60K budget",
+        "response": {
+          "invoice_id": "sf_inv_e5f6789012345678",
+          "payment_token_id": "sf_tok_b4a5987654321abc",
+          "amount": 50000.00,
+          "currency": "USD",
+          "status": "draft",
+          "client_email": "raj@cloudnova.dev",
+          "client_name": "Raj Patel",
+          "description": "Backend Architecture — Multi-Tenant SaaS Platform for CloudNova. Includes multi-tenancy design, database sharding strategy, API layer architecture, and mentorship for junior dev team. Target: Q3 2026 launch.",
+          "payment_url": "https://pay.skyfire.xyz/sf_tok_b4a5987654321abc",
+          "created_at": "2026-02-28T10:48:00.415Z",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 330,
+        "status": "success",
+        "note": "Awaiting human approval"
+      },
+      {
+        "tool": "create_invoice",
+        "call_id": "skyfire_inv_006",
+        "timestamp": "2026-02-28T10:55:00Z",
+        "input": {
+          "client_email": "anna.kozlov@securenet.io",
+          "client_name": "Anna Kozlov",
+          "amount": 40000.00,
+          "description": "API Security Architecture Audit + Gateway Design — SecureNet. 3-month engagement. Includes threat modeling, API gateway design, zero-trust implementation, and compliance review. Referred by Jake Chen."
+        },
+        "lead_context": "LINKEDIN LEAD — Anna Kozlov VP Eng at SecureNet, referral, $75M Series C",
+        "response": {
+          "invoice_id": "sf_inv_f678901234567890",
+          "payment_token_id": "sf_tok_a598765432abcdef",
+          "amount": 40000.00,
+          "currency": "USD",
+          "status": "draft",
+          "client_email": "anna.kozlov@securenet.io",
+          "client_name": "Anna Kozlov",
+          "description": "API Security Architecture Audit + Gateway Design — SecureNet. 3-month engagement. Includes threat modeling, API gateway design, zero-trust implementation, and compliance review. Referred by Jake Chen.",
+          "payment_url": "https://pay.skyfire.xyz/sf_tok_a598765432abcdef",
+          "created_at": "2026-02-28T10:55:00.360Z",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 315,
+        "status": "success",
+        "note": "High confidence — referral + pre-approved budget"
+      }
+    ],
+
+    "invoice_sending": [
+      {
+        "tool": "send_invoice",
+        "call_id": "skyfire_send_001",
+        "timestamp": "2026-02-28T10:16:30Z",
+        "input": { "invoice_id": "sf_inv_a1b2c3d4e5f67890" },
+        "lead_context": "Sending Priya Sharma invoice after human approval",
+        "response": {
+          "invoice_id": "sf_inv_a1b2c3d4e5f67890",
+          "status": "sent",
+          "sent_at": "2026-02-28T10:16:30.200Z",
+          "message": "Invoice sf_inv_a1b2c3d4e5f67890 has been sent to the client with payment link.",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 310,
+        "status": "success",
+        "approval": "human_approved_at: 2026-02-28T10:16:15Z"
+      },
+      {
+        "tool": "send_invoice",
+        "call_id": "skyfire_send_002",
+        "timestamp": "2026-02-28T10:23:00Z",
+        "input": { "invoice_id": "sf_inv_b2c3d4e5f6789012" },
+        "lead_context": "Sending David Park invoice — expedited after urgent approval",
+        "response": {
+          "invoice_id": "sf_inv_b2c3d4e5f6789012",
+          "status": "sent",
+          "sent_at": "2026-02-28T10:23:00.180Z",
+          "message": "Invoice sf_inv_b2c3d4e5f6789012 has been sent to the client with payment link.",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 295,
+        "status": "success",
+        "approval": "human_approved_at: 2026-02-28T10:22:45Z"
+      },
+      {
+        "tool": "send_invoice",
+        "call_id": "skyfire_send_003",
+        "timestamp": "2026-02-28T10:39:30Z",
+        "input": { "invoice_id": "sf_inv_c3d4e5f678901234" },
+        "lead_context": "Sending Marcus Rodriguez UPSELL invoice",
+        "response": {
+          "invoice_id": "sf_inv_c3d4e5f678901234",
+          "status": "sent",
+          "sent_at": "2026-02-28T10:39:30.220Z",
+          "message": "Invoice sf_inv_c3d4e5f678901234 has been sent to the client with payment link.",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 305,
+        "status": "success",
+        "approval": "human_approved_at: 2026-02-28T10:39:10Z"
+      }
+    ],
+
+    "invoice_status_checks": [
+      {
+        "tool": "check_invoice_status",
+        "call_id": "skyfire_chk_001",
+        "timestamp": "2026-02-28T11:00:00Z",
+        "input": { "invoice_id": "sf_inv_a1b2c3d4e5f67890" },
+        "lead_context": "Checking Priya Sharma invoice — sent 45 min ago",
+        "response": {
+          "invoice_id": "sf_inv_a1b2c3d4e5f67890",
+          "status": "paid",
+          "paid_at": "2026-02-28T10:58:22.500Z",
+          "message": "Invoice sf_inv_a1b2c3d4e5f67890 has been paid via Skyfire!",
+          "transaction_hash": "0xa1b2c3d4e5f67890abcdef1234567890",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 200,
+        "status": "success"
+      },
+      {
+        "tool": "check_invoice_status",
+        "call_id": "skyfire_chk_002",
+        "timestamp": "2026-02-28T11:00:30Z",
+        "input": { "invoice_id": "sf_inv_b2c3d4e5f6789012" },
+        "lead_context": "Checking David Park invoice — sent 37 min ago",
+        "response": {
+          "invoice_id": "sf_inv_b2c3d4e5f6789012",
+          "status": "sent",
+          "message": "Invoice sf_inv_b2c3d4e5f6789012 is still pending payment.",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 185,
+        "status": "success"
+      },
+      {
+        "tool": "check_invoice_status",
+        "call_id": "skyfire_chk_003",
+        "timestamp": "2026-02-28T11:01:00Z",
+        "input": { "invoice_id": "sf_inv_c3d4e5f678901234" },
+        "lead_context": "Checking Marcus Rodriguez UPSELL invoice — sent 22 min ago",
+        "response": {
+          "invoice_id": "sf_inv_c3d4e5f678901234",
+          "status": "paid",
+          "paid_at": "2026-02-28T10:55:10.800Z",
+          "message": "Invoice sf_inv_c3d4e5f678901234 has been paid via Skyfire!",
+          "transaction_hash": "0xc3d4e5f678901234abcdef5678901234",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 195,
+        "status": "success"
+      }
+    ],
+
+    "agent_payments": [
+      {
+        "tool": "skyfire_pay",
+        "call_id": "skyfire_pay_001",
+        "timestamp": "2026-02-28T10:01:00Z",
+        "input": {
+          "amount": 0.50,
+          "recipient": "Composio",
+          "purpose": "LinkedIn search API call — Priya Sharma research"
+        },
+        "response": {
+          "skyfire_payment_id": "sf_pay_1a2b3c4d5e6f7890",
+          "amount": 0.50,
+          "currency": "USD",
+          "recipient": "Composio",
+          "purpose": "LinkedIn search API call — Priya Sharma research",
+          "status": "completed",
+          "transaction_hash": "0x1a2b3c4d5e6f7890abcdef0123456789",
+          "remaining_budget": 9.50,
+          "processed_at": "2026-02-28T10:01:00.500Z",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 510,
+        "status": "success"
+      },
+      {
+        "tool": "skyfire_pay",
+        "call_id": "skyfire_pay_002",
+        "timestamp": "2026-02-28T10:02:00Z",
+        "input": {
+          "amount": 0.50,
+          "recipient": "Composio",
+          "purpose": "Web search API call — TechFusion funding research"
+        },
+        "response": {
+          "skyfire_payment_id": "sf_pay_2b3c4d5e6f789012",
+          "amount": 0.50,
+          "currency": "USD",
+          "recipient": "Composio",
+          "purpose": "Web search API call — TechFusion funding research",
+          "status": "completed",
+          "transaction_hash": "0x2b3c4d5e6f789012abcdef3456789012",
+          "remaining_budget": 9.00,
+          "processed_at": "2026-02-28T10:02:00.480Z",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 490,
+        "status": "success"
+      },
+      {
+        "tool": "skyfire_pay",
+        "call_id": "skyfire_pay_003",
+        "timestamp": "2026-02-28T10:06:00Z",
+        "input": {
+          "amount": 0.50,
+          "recipient": "Composio",
+          "purpose": "LinkedIn search API call — David Park research"
+        },
+        "response": {
+          "skyfire_payment_id": "sf_pay_3c4d5e6f78901234",
+          "amount": 0.50,
+          "currency": "USD",
+          "recipient": "Composio",
+          "purpose": "LinkedIn search API call — David Park research",
+          "status": "completed",
+          "transaction_hash": "0x3c4d5e6f78901234abcdef5678901234",
+          "remaining_budget": 8.50,
+          "processed_at": "2026-02-28T10:06:00.520Z",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 505,
+        "status": "success"
+      },
+      {
+        "tool": "skyfire_pay",
+        "call_id": "skyfire_pay_004",
+        "timestamp": "2026-02-28T10:12:00Z",
+        "input": {
+          "amount": 0.50,
+          "recipient": "Composio",
+          "purpose": "LinkedIn + Gmail search — Emily Watson research"
+        },
+        "response": {
+          "skyfire_payment_id": "sf_pay_4d5e6f7890123456",
+          "amount": 0.50,
+          "currency": "USD",
+          "recipient": "Composio",
+          "purpose": "LinkedIn + Gmail search — Emily Watson research",
+          "status": "completed",
+          "transaction_hash": "0x4d5e6f7890123456abcdef7890123456",
+          "remaining_budget": 8.00,
+          "processed_at": "2026-02-28T10:12:00.495Z",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 498,
+        "status": "success"
+      },
+      {
+        "tool": "skyfire_pay",
+        "call_id": "skyfire_pay_005",
+        "timestamp": "2026-02-28T10:26:00Z",
+        "input": {
+          "amount": 0.50,
+          "recipient": "Composio",
+          "purpose": "LinkedIn + Web search — Raj Patel / CloudNova research"
+        },
+        "response": {
+          "skyfire_payment_id": "sf_pay_5e6f789012345678",
+          "amount": 0.50,
+          "currency": "USD",
+          "recipient": "Composio",
+          "purpose": "LinkedIn + Web search — Raj Patel / CloudNova research",
+          "status": "completed",
+          "transaction_hash": "0x5e6f789012345678abcdef9012345678",
+          "remaining_budget": 7.50,
+          "processed_at": "2026-02-28T10:26:00.510Z",
+          "environment": "sandbox",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 515,
+        "status": "success"
+      },
+      {
+        "tool": "skyfire_pay",
+        "call_id": "skyfire_pay_budget_exceeded",
+        "timestamp": "2026-02-28T11:30:00Z",
+        "input": {
+          "amount": 15.00,
+          "recipient": "Premium Data Provider",
+          "purpose": "Deep background check — enterprise data enrichment"
+        },
+        "response": {
+          "status": "rejected",
+          "error": "BUDGET_EXCEEDED",
+          "message": "Payment of $15.00 exceeds remaining budget of $7.50. Budget cap is $10.00. Human approval required to increase budget.",
+          "source": "skyfire_mock"
+        },
+        "latency_ms": 50,
+        "status": "rejected",
+        "note": "Demonstrates budget cap enforcement — agent cannot overspend without human approval"
+      }
+    ]
+  },
+
+  "snowflake_logs": {
+    "description": "Logs from Snowflake tools: writes to tables, natural language reads, and Cortex ML forecasting. Used across all 4 agents, primarily by Revenue Analyst (WS4).",
+
+    "writes": [
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_001",
+        "timestamp": "2026-02-28T10:03:00Z",
+        "input": {
+          "table": "agent_logs",
+          "data": "{\"agent\": \"lead_researcher\", \"action\": \"research_complete\", \"message\": \"Completed dossier for Priya Sharma / TechFusion. Confidence: 0.92. Sources: LinkedIn, TechCrunch, Forbes.\", \"timestamp\": \"2026-02-28T10:03:00Z\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "agent_logs",
+          "record_id": "sf_a1b2c3d4e5f6",
+          "row_count": 1,
+          "total_rows_in_table": 1,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 150,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_002",
+        "timestamp": "2026-02-28T10:15:30Z",
+        "input": {
+          "table": "proposals",
+          "data": "{\"id\": \"prop_008\", \"lead_name\": \"Priya Sharma\", \"company\": \"TechFusion\", \"price\": 52000.0, \"status\": \"sent\", \"created_at\": \"2026-02-28\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "proposals",
+          "record_id": "sf_b2c3d4e5f678",
+          "row_count": 1,
+          "total_rows_in_table": 8,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 165,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_003",
+        "timestamp": "2026-02-28T10:16:45Z",
+        "input": {
+          "table": "invoices",
+          "data": "{\"id\": \"inv_008\", \"lead_name\": \"Priya Sharma\", \"company\": \"TechFusion\", \"amount\": 52000.0, \"status\": \"sent\", \"created_at\": \"2026-02-28\", \"paid_at\": null}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "invoices",
+          "record_id": "sf_c3d4e5f67890",
+          "row_count": 1,
+          "total_rows_in_table": 8,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 155,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_004",
+        "timestamp": "2026-02-28T10:17:00Z",
+        "input": {
+          "table": "agent_logs",
+          "data": "{\"agent\": \"invoicer\", \"action\": \"invoice_sent\", \"message\": \"Skyfire invoice sf_inv_a1b2c3d4e5f67890 created and sent to priya@techfusion.ai for $52,000. Payment URL delivered.\", \"timestamp\": \"2026-02-28T10:16:30Z\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "agent_logs",
+          "record_id": "sf_d4e5f6789012",
+          "row_count": 1,
+          "total_rows_in_table": 2,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 140,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_005",
+        "timestamp": "2026-02-28T10:22:30Z",
+        "input": {
+          "table": "proposals",
+          "data": "{\"id\": \"prop_009\", \"lead_name\": \"David Park\", \"company\": \"Summit Ventures\", \"price\": 12000.0, \"status\": \"sent\", \"created_at\": \"2026-02-28\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "proposals",
+          "record_id": "sf_e5f678901234",
+          "row_count": 1,
+          "total_rows_in_table": 9,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 160,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_006",
+        "timestamp": "2026-02-28T10:38:30Z",
+        "input": {
+          "table": "leads",
+          "data": "{\"name\": \"Marcus Rodriguez\", \"company\": \"CloudScale AI\", \"email\": \"marcus@cloudscale.ai\", \"industry\": \"AI/ML Platform\", \"days_since_contact\": 0, \"status\": \"active\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "leads",
+          "record_id": "sf_f67890123456",
+          "row_count": 1,
+          "total_rows_in_table": 6,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 145,
+        "status": "success",
+        "note": "UPSELL — Marcus Rodriguez moved from 'stale' (72 days) to 'active' (0 days)"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_007",
+        "timestamp": "2026-02-28T10:39:00Z",
+        "input": {
+          "table": "proposals",
+          "data": "{\"id\": \"prop_010\", \"lead_name\": \"Marcus Rodriguez\", \"company\": \"CloudScale AI\", \"price\": 35000.0, \"status\": \"sent\", \"created_at\": \"2026-02-28\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "proposals",
+          "record_id": "sf_078901234567",
+          "row_count": 1,
+          "total_rows_in_table": 10,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 155,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_008",
+        "timestamp": "2026-02-28T10:43:00Z",
+        "input": {
+          "table": "agent_logs",
+          "data": "{\"agent\": \"revenue_analyst\", \"action\": \"upsell_tracked\", \"message\": \"UPSELL complete: Lisa Kim / EdPlatform LTV updated from $15K to $60K. Invoice $45K created for real-time collaboration feature. Highest-trust returning client.\", \"timestamp\": \"2026-02-28T10:43:00Z\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "agent_logs",
+          "record_id": "sf_189012345678",
+          "row_count": 1,
+          "total_rows_in_table": 3,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 148,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_write",
+        "call_id": "sf_write_009",
+        "timestamp": "2026-02-28T11:00:30Z",
+        "input": {
+          "table": "agent_logs",
+          "data": "{\"agent\": \"revenue_analyst\", \"action\": \"pipeline_summary\", \"message\": \"Pipeline run complete. 6 leads processed: 4 PROPOSE, 1 NURTURE, 1 DISQUALIFY. New pipeline value: $234K. Total invoiced this run: $194K. 2 upsells detected. 1 budget rejection logged.\", \"timestamp\": \"2026-02-28T11:00:30Z\"}"
+        },
+        "response": {
+          "status": "inserted",
+          "table": "agent_logs",
+          "record_id": "sf_290123456789",
+          "row_count": 1,
+          "total_rows_in_table": 4,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 152,
+        "status": "success"
+      }
+    ],
+
+    "reads": [
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_001",
+        "timestamp": "2026-02-28T10:00:15Z",
+        "input": { "query": "all leads" },
+        "context": "Revenue Analyst loading current lead list at pipeline start",
+        "response": {
+          "leads": [
+            { "name": "Sarah Chen", "company": "DataFlow Labs", "email": "sarah@dataflow.io", "industry": "Data Infrastructure", "days_since_contact": 15, "status": "active" },
+            { "name": "Marcus Rodriguez", "company": "CloudScale AI", "email": "marcus@cloudscale.ai", "industry": "AI/ML Platform", "days_since_contact": 72, "status": "stale" },
+            { "name": "Priya Patel", "company": "FinServe Pro", "email": "priya@finservepro.com", "industry": "Fintech", "days_since_contact": 90, "status": "stale" },
+            { "name": "James O'Brien", "company": "GreenTech Solutions", "email": "james@greentechsol.com", "industry": "CleanTech", "days_since_contact": 5, "status": "active" },
+            { "name": "Lisa Kim", "company": "EdPlatform Inc", "email": "lisa@edplatform.co", "industry": "EdTech", "days_since_contact": 120, "status": "stale" }
+          ],
+          "count": 5,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 120,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_002",
+        "timestamp": "2026-02-28T10:00:20Z",
+        "input": { "query": "stale clients not contacted in 60 days" },
+        "context": "Revenue Analyst identifying upsell candidates",
+        "response": {
+          "stale_clients": [
+            { "name": "Marcus Rodriguez", "company": "CloudScale AI", "email": "marcus@cloudscale.ai", "industry": "AI/ML Platform", "days_since_contact": 72, "status": "stale" },
+            { "name": "Priya Patel", "company": "FinServe Pro", "email": "priya@finservepro.com", "industry": "Fintech", "days_since_contact": 90, "status": "stale" },
+            { "name": "Lisa Kim", "company": "EdPlatform Inc", "email": "lisa@edplatform.co", "industry": "EdTech", "days_since_contact": 120, "status": "stale" }
+          ],
+          "count": 3,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 115,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_003",
+        "timestamp": "2026-02-28T10:00:30Z",
+        "input": { "query": "total revenue" },
+        "context": "Revenue Analyst computing current revenue state",
+        "response": {
+          "total_invoiced": 120500.0,
+          "total_paid": 99000.0,
+          "total_outstanding": 21500.0,
+          "invoice_count": 7,
+          "paid_count": 5,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 110,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_004",
+        "timestamp": "2026-02-28T10:00:40Z",
+        "input": { "query": "all proposals" },
+        "context": "Revenue Analyst reviewing proposal pipeline",
+        "response": {
+          "proposals": [
+            { "id": "prop_001", "lead_name": "Sarah Chen", "company": "DataFlow Labs", "price": 18000.0, "status": "accepted", "created_at": "2025-08-15" },
+            { "id": "prop_002", "lead_name": "Marcus Rodriguez", "company": "CloudScale AI", "price": 24000.0, "status": "accepted", "created_at": "2025-06-20" },
+            { "id": "prop_003", "lead_name": "Priya Patel", "company": "FinServe Pro", "price": 12000.0, "status": "accepted", "created_at": "2025-05-10" },
+            { "id": "prop_004", "lead_name": "James O'Brien", "company": "GreenTech Solutions", "price": 8500.0, "status": "sent", "created_at": "2025-11-28" },
+            { "id": "prop_005", "lead_name": "Lisa Kim", "company": "EdPlatform Inc", "price": 15000.0, "status": "accepted", "created_at": "2025-04-05" },
+            { "id": "prop_006", "lead_name": "Tom Williams", "company": "RetailAI", "price": 22000.0, "status": "rejected", "created_at": "2025-07-18" },
+            { "id": "prop_007", "lead_name": "Anna Mueller", "company": "HealthSync", "price": 30000.0, "status": "accepted", "created_at": "2025-09-01" }
+          ],
+          "count": 7,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 125,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_005",
+        "timestamp": "2026-02-28T10:00:50Z",
+        "input": { "query": "all invoices" },
+        "context": "Revenue Analyst loading full invoice history",
+        "response": {
+          "invoices": [
+            { "id": "inv_001", "lead_name": "Sarah Chen", "company": "DataFlow Labs", "amount": 18000.0, "status": "paid", "created_at": "2025-08-20", "paid_at": "2025-09-05" },
+            { "id": "inv_002", "lead_name": "Marcus Rodriguez", "company": "CloudScale AI", "amount": 24000.0, "status": "paid", "created_at": "2025-06-25", "paid_at": "2025-07-15" },
+            { "id": "inv_003", "lead_name": "Priya Patel", "company": "FinServe Pro", "amount": 12000.0, "status": "paid", "created_at": "2025-05-15", "paid_at": "2025-06-01" },
+            { "id": "inv_004", "lead_name": "Lisa Kim", "company": "EdPlatform Inc", "amount": 15000.0, "status": "paid", "created_at": "2025-04-10", "paid_at": "2025-04-28" },
+            { "id": "inv_005", "lead_name": "Anna Mueller", "company": "HealthSync", "amount": 30000.0, "status": "paid", "created_at": "2025-09-05", "paid_at": "2025-10-01" },
+            { "id": "inv_006", "lead_name": "Sarah Chen", "company": "DataFlow Labs", "amount": 9500.0, "status": "sent", "created_at": "2025-11-15", "paid_at": null },
+            { "id": "inv_007", "lead_name": "Marcus Rodriguez", "company": "CloudScale AI", "amount": 12000.0, "status": "overdue", "created_at": "2025-10-01", "paid_at": null }
+          ],
+          "count": 7,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 130,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_006",
+        "timestamp": "2026-02-28T11:01:30Z",
+        "input": { "query": "revenue" },
+        "context": "Revenue Analyst computing post-pipeline revenue metrics",
+        "response": {
+          "total_revenue": 99000.0,
+          "avg_deal_size": 14142.86,
+          "monthly_recurring": 16500.0,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 118,
+        "status": "success"
+      },
+      {
+        "tool": "snowflake_read",
+        "call_id": "sf_read_007",
+        "timestamp": "2026-02-28T11:02:00Z",
+        "input": { "query": "upsell candidates" },
+        "context": "Revenue Analyst checking remaining upsell opportunities after pipeline run",
+        "response": {
+          "stale_clients": [
+            { "name": "Priya Patel", "company": "FinServe Pro", "email": "priya@finservepro.com", "industry": "Fintech", "days_since_contact": 90, "status": "stale" }
+          ],
+          "count": 1,
+          "source": "snowflake_mock"
+        },
+        "latency_ms": 112,
+        "status": "success",
+        "note": "Marcus and Lisa moved to active via upsell; only Priya Patel remains stale"
+      }
+    ],
+
+    "forecasts": [
+      {
+        "tool": "snowflake_forecast",
+        "call_id": "sf_forecast_001",
+        "timestamp": "2026-02-28T11:05:00Z",
+        "input": { "months_ahead": 6 },
+        "context": "Revenue Analyst generating 6-month revenue forecast via Cortex ML",
+        "response": {
+          "forecast": [
+            { "month": "2026-03", "predicted_revenue": 16200.00, "lower_bound": 14580.00, "upper_bound": 17820.00 },
+            { "month": "2026-04", "predicted_revenue": 17496.00, "lower_bound": 15746.40, "upper_bound": 19245.60 },
+            { "month": "2026-05", "predicted_revenue": 18895.68, "lower_bound": 17006.11, "upper_bound": 20785.25 },
+            { "month": "2026-06", "predicted_revenue": 20407.33, "lower_bound": 18366.60, "upper_bound": 22448.07 },
+            { "month": "2026-07", "predicted_revenue": 22039.92, "lower_bound": 19835.93, "upper_bound": 24243.91 },
+            { "month": "2026-08", "predicted_revenue": 23803.11, "lower_bound": 21422.80, "upper_bound": 26183.43 }
+          ],
+          "model": "time_series_exponential_growth",
+          "base_revenue": 15000.0,
+          "growth_rate_monthly": "8.0%",
+          "confidence_level": 0.9,
+          "source": "snowflake_cortex_mock"
+        },
+        "latency_ms": 850,
+        "status": "success",
+        "note": "6-month forecast projects revenue growing from $16.2K to $23.8K/month at 8% monthly growth"
+      }
+    ]
+  },
+
+  "pipeline_summary": {
+    "description": "End-to-end summary of all integration calls during this pipeline run",
+    "total_duration_seconds": 3900,
+    "total_tool_calls": 38,
+    "by_integration": {
+      "composio": {
+        "linkedin_search_calls": 6,
+        "gmail_search_calls": 5,
+        "web_search_calls": 4,
+        "total_calls": 15,
+        "avg_latency_ms": 326,
+        "all_succeeded": true
+      },
+      "skyfire": {
+        "balance_check_calls": 2,
+        "create_invoice_calls": 6,
+        "send_invoice_calls": 3,
+        "status_check_calls": 3,
+        "agent_payment_calls": 6,
+        "total_calls": 20,
+        "avg_latency_ms": 272,
+        "budget_rejections": 1,
+        "total_agent_spend": 2.50,
+        "remaining_budget": 7.50,
+        "total_invoiced_this_run": 234000.0
+      },
+      "snowflake": {
+        "write_calls": 9,
+        "read_calls": 7,
+        "forecast_calls": 1,
+        "total_calls": 17,
+        "avg_latency_ms": 152,
+        "all_succeeded": true,
+        "tables_modified": ["agent_logs", "proposals", "invoices", "leads"]
+      }
+    },
+    "leads_processed": {
+      "total": 8,
+      "propose": 4,
+      "nurture": 1,
+      "disqualify": 1,
+      "upsell": 2
+    },
+    "invoices_created": 6,
+    "invoices_sent": 3,
+    "invoices_paid": 2,
+    "invoices_pending": 1,
+    "total_pipeline_value": 234000.0
+  }
+}

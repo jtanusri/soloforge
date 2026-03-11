@@ -1,0 +1,112 @@
+{
+  "description": "Snowflake DB State — What's available in the SOLOFORGE database when mock mode is active. The Snowflake mock store (_mock_store) is initialized from data/mock_invoices.json on module import, then grows as the pipeline runs.",
+  "database": "SOLOFORGE",
+  "schema": "PUBLIC",
+  "warehouse": "COMPUTE_WH",
+  "tables": {
+    "leads": {
+      "description": "Client/lead contact records. Loaded from mock_invoices.json on startup. New leads added by Revenue Analyst (WS4) via snowflake_write.",
+      "row_count": 5,
+      "columns": ["name", "company", "email", "industry", "days_since_contact", "status"],
+      "seed_data": [
+        {"name": "Sarah Chen", "company": "DataFlow Labs", "email": "sarah@dataflow.io", "industry": "Data Infrastructure", "days_since_contact": 15, "status": "active"},
+        {"name": "Marcus Rodriguez", "company": "CloudScale AI", "email": "marcus@cloudscale.ai", "industry": "AI/ML Platform", "days_since_contact": 72, "status": "stale"},
+        {"name": "Priya Patel", "company": "FinServe Pro", "email": "priya@finservepro.com", "industry": "Fintech", "days_since_contact": 90, "status": "stale"},
+        {"name": "James O'Brien", "company": "GreenTech Solutions", "email": "james@greentechsol.com", "industry": "CleanTech", "days_since_contact": 5, "status": "active"},
+        {"name": "Lisa Kim", "company": "EdPlatform Inc", "email": "lisa@edplatform.co", "industry": "EdTech", "days_since_contact": 120, "status": "stale"}
+      ],
+      "queryable_via": "snowflake_read tool with natural language: 'all leads', 'stale clients not contacted in 60 days', 'upsell candidates'",
+      "stale_client_threshold": "60 days — clients with days_since_contact > 60 appear in upsell queries",
+      "stale_clients_currently": ["Marcus Rodriguez (72 days)", "Priya Patel (90 days)", "Lisa Kim (120 days)"]
+    },
+    "proposals": {
+      "description": "Proposal records with status tracking. Loaded from seed + new proposals added by Proposal Writer (WS2) via save_proposal tool.",
+      "row_count": 7,
+      "columns": ["id", "lead_name", "company", "price", "status", "created_at"],
+      "seed_data": [
+        {"id": "prop_001", "lead_name": "Sarah Chen", "company": "DataFlow Labs", "price": 18000.0, "status": "accepted", "created_at": "2025-08-15"},
+        {"id": "prop_002", "lead_name": "Marcus Rodriguez", "company": "CloudScale AI", "price": 24000.0, "status": "accepted", "created_at": "2025-06-20"},
+        {"id": "prop_003", "lead_name": "Priya Patel", "company": "FinServe Pro", "price": 12000.0, "status": "accepted", "created_at": "2025-05-10"},
+        {"id": "prop_004", "lead_name": "James O'Brien", "company": "GreenTech Solutions", "price": 8500.0, "status": "sent", "created_at": "2025-11-28"},
+        {"id": "prop_005", "lead_name": "Lisa Kim", "company": "EdPlatform Inc", "price": 15000.0, "status": "accepted", "created_at": "2025-04-05"},
+        {"id": "prop_006", "lead_name": "Tom Williams", "company": "RetailAI", "price": 22000.0, "status": "rejected", "created_at": "2025-07-18"},
+        {"id": "prop_007", "lead_name": "Anna Mueller", "company": "HealthSync", "price": 30000.0, "status": "accepted", "created_at": "2025-09-01"}
+      ],
+      "queryable_via": "snowflake_read tool: 'all proposals', 'accepted proposals', 'proposal status'",
+      "aggregate_stats": {
+        "total_proposals": 7,
+        "accepted": 5,
+        "sent": 1,
+        "rejected": 1,
+        "close_rate": 0.71,
+        "total_proposed_value": 129500.0,
+        "average_proposal_value": 18500.0
+      }
+    },
+    "invoices": {
+      "description": "Invoice records with payment tracking. Loaded from seed + new invoices added by Revenue Analyst (WS4) via snowflake_write.",
+      "row_count": 7,
+      "columns": ["id", "lead_name", "company", "amount", "status", "created_at", "paid_at"],
+      "seed_data": [
+        {"id": "inv_001", "lead_name": "Sarah Chen", "company": "DataFlow Labs", "amount": 18000.0, "status": "paid", "created_at": "2025-08-20", "paid_at": "2025-09-05"},
+        {"id": "inv_002", "lead_name": "Marcus Rodriguez", "company": "CloudScale AI", "amount": 24000.0, "status": "paid", "created_at": "2025-06-25", "paid_at": "2025-07-15"},
+        {"id": "inv_003", "lead_name": "Priya Patel", "company": "FinServe Pro", "amount": 12000.0, "status": "paid", "created_at": "2025-05-15", "paid_at": "2025-06-01"},
+        {"id": "inv_004", "lead_name": "Lisa Kim", "company": "EdPlatform Inc", "amount": 15000.0, "status": "paid", "created_at": "2025-04-10", "paid_at": "2025-04-28"},
+        {"id": "inv_005", "lead_name": "Anna Mueller", "company": "HealthSync", "amount": 30000.0, "status": "paid", "created_at": "2025-09-05", "paid_at": "2025-10-01"},
+        {"id": "inv_006", "lead_name": "Sarah Chen", "company": "DataFlow Labs", "amount": 9500.0, "status": "sent", "created_at": "2025-11-15", "paid_at": null},
+        {"id": "inv_007", "lead_name": "Marcus Rodriguez", "company": "CloudScale AI", "amount": 12000.0, "status": "overdue", "created_at": "2025-10-01", "paid_at": null}
+      ],
+      "queryable_via": "snowflake_read tool: 'all invoices', 'total revenue', 'outstanding invoices', 'invoice summary'",
+      "aggregate_stats": {
+        "total_invoiced": 120500.0,
+        "total_paid": 99000.0,
+        "total_outstanding": 21500.0,
+        "paid_count": 5,
+        "sent_count": 1,
+        "overdue_count": 1,
+        "average_invoice_amount": 17214.29
+      }
+    },
+    "agent_logs": {
+      "description": "Runtime logs from all 4 agents. Starts empty, grows as pipeline processes leads.",
+      "row_count": 0,
+      "columns": ["_id", "_inserted_at", "agent", "action", "message", "timestamp"],
+      "note": "Populated at runtime by snowflake_write calls during pipeline execution."
+    }
+  },
+  "cortex_forecasting": {
+    "description": "Snowflake Cortex ML forecasting via snowflake_forecast tool",
+    "function": "SNOWFLAKE.ML.FORECAST()",
+    "input_table": "revenue_metrics (derived from invoices)",
+    "default_months_ahead": 6,
+    "model": "time_series_exponential_growth",
+    "mock_parameters": {
+      "base_revenue": 15000.0,
+      "growth_rate_monthly": "8%",
+      "confidence_level": 0.9,
+      "confidence_band": "±10%"
+    },
+    "sample_output": [
+      {"month": "2026-03", "predicted_revenue": 16200.0, "lower_bound": 14580.0, "upper_bound": 17820.0},
+      {"month": "2026-04", "predicted_revenue": 17496.0, "lower_bound": 15746.4, "upper_bound": 19245.6},
+      {"month": "2026-05", "predicted_revenue": 18895.68, "lower_bound": 17006.11, "upper_bound": 20785.25},
+      {"month": "2026-06", "predicted_revenue": 20407.33, "lower_bound": 18366.6, "upper_bound": 22448.07},
+      {"month": "2026-07", "predicted_revenue": 22039.92, "lower_bound": 19835.93, "upper_bound": 24243.91},
+      {"month": "2026-08", "predicted_revenue": 23803.11, "lower_bound": 21422.8, "upper_bound": 26183.43}
+    ]
+  },
+  "natural_language_queries": {
+    "description": "The snowflake_read tool accepts natural language queries and routes them to mock data. Here are supported query patterns and what they return.",
+    "supported_queries": [
+      {"query": "all invoices", "returns": "Full list of all 7 invoices with amounts, statuses, dates"},
+      {"query": "total revenue", "returns": "Aggregated: total_invoiced, total_paid ($99K), total_outstanding ($21.5K), counts"},
+      {"query": "invoice summary", "returns": "Same as 'total revenue' — aggregate invoice stats"},
+      {"query": "all leads", "returns": "Full list of all 5 leads with contact status"},
+      {"query": "stale clients not contacted in 60 days", "returns": "Filtered list: Marcus (72d), Priya (90d), Lisa (120d)"},
+      {"query": "upsell candidates", "returns": "Same as stale clients — triggers upsell filter"},
+      {"query": "all proposals", "returns": "Full list of all 7 proposals with prices and statuses"},
+      {"query": "revenue", "returns": "Total revenue ($99K), avg deal size, estimated MRR"},
+      {"query": "monthly revenue", "returns": "Same as 'revenue' — total + MRR breakdown"}
+    ]
+  }
+}

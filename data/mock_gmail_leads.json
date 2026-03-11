@@ -1,0 +1,355 @@
+{
+  "description": "SoloForge Gmail Lead Detector — Raw emails from inbox and their processed Unified Lead Objects",
+  "raw_emails": [
+    {
+      "email_id": "msg-gmail-001",
+      "from": "Sarah Chen <sarah.chen@brightpath.io>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "Need help building a SaaS dashboard — ASAP",
+      "date": "2026-02-25T09:14:00Z",
+      "body": "Hi,\n\nI'm the VP of Product at BrightPath and we're looking for a freelance developer to build out an analytics dashboard for our SaaS platform. We have a tight deadline — need an MVP by end of March.\n\nOur budget is around $15K-$20K for this phase. We're using React + Node on the frontend and would love someone who can own the full stack.\n\nCan we hop on a call this week?\n\nBest,\nSarah Chen\nVP of Product, BrightPath\nsarah.chen@brightpath.io\n(415) 555-0142",
+      "signature_parsed": {
+        "name": "Sarah Chen",
+        "title": "VP of Product",
+        "company": "BrightPath",
+        "email": "sarah.chen@brightpath.io",
+        "phone": "(415) 555-0142"
+      },
+      "labels": ["INBOX", "IMPORTANT"],
+      "is_reply": false
+    },
+    {
+      "email_id": "msg-gmail-002",
+      "from": "James Okafor <james@naijalogistics.com>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "Consulting inquiry — supply chain optimization",
+      "date": "2026-02-24T14:37:00Z",
+      "body": "Hello,\n\nI found your profile through a colleague's recommendation. We're a mid-size logistics company based in Lagos with operations in 4 West African countries.\n\nWe're struggling with our supply chain visibility and think we need a custom solution. Not sure what this would cost but we have budget allocated for Q2.\n\nWould love to discuss.\n\nRegards,\nJames Okafor\nCEO, NaijaLogistics\njames@naijalogistics.com",
+      "signature_parsed": {
+        "name": "James Okafor",
+        "title": "CEO",
+        "company": "NaijaLogistics",
+        "email": "james@naijalogistics.com",
+        "phone": null
+      },
+      "labels": ["INBOX"],
+      "is_reply": false
+    },
+    {
+      "email_id": "msg-gmail-003",
+      "from": "Emily Watson <emily.w@greenvine.co>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "Re: Your article on API design",
+      "date": "2026-02-26T11:02:00Z",
+      "body": "Hey!\n\nLoved your article on API design patterns. I'm a solo founder building a marketplace for sustainable goods and I'm hitting a wall with our API architecture.\n\nDo you do consulting or coaching? I just need someone to review what we have and point us in the right direction. Maybe 5-10 hours of your time.\n\nThanks,\nEmily",
+      "signature_parsed": {
+        "name": "Emily Watson",
+        "title": null,
+        "company": "GreenVine",
+        "email": "emily.w@greenvine.co",
+        "phone": null
+      },
+      "labels": ["INBOX"],
+      "is_reply": false
+    },
+    {
+      "email_id": "msg-gmail-004",
+      "from": "no-reply@techcrunch.com",
+      "to": "hello@mysolobusiness.com",
+      "subject": "TechCrunch Daily Digest — Feb 25",
+      "date": "2026-02-25T06:00:00Z",
+      "body": "Today's top stories: AI funding hits new highs...",
+      "signature_parsed": null,
+      "labels": ["INBOX", "PROMOTIONS"],
+      "is_reply": false,
+      "_classification": "IGNORED — newsletter/marketing email"
+    },
+    {
+      "email_id": "msg-gmail-005",
+      "from": "David Park <dpark@summitventures.vc>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "Portfolio company needs technical help — urgent",
+      "date": "2026-02-27T08:45:00Z",
+      "body": "Hi,\n\nI'm a partner at Summit Ventures. One of our portfolio companies (Series A, fintech) is looking for a senior engineer to help them ship a critical feature by Friday. They're willing to pay a premium rate.\n\nThis is urgent — can you chat today?\n\nDavid Park\nPartner, Summit Ventures\ndpark@summitventures.vc\n(650) 555-0198",
+      "signature_parsed": {
+        "name": "David Park",
+        "title": "Partner",
+        "company": "Summit Ventures",
+        "email": "dpark@summitventures.vc",
+        "phone": "(650) 555-0198"
+      },
+      "labels": ["INBOX", "IMPORTANT"],
+      "is_reply": false
+    },
+    {
+      "email_id": "msg-gmail-006",
+      "from": "Maria Gonzalez <maria@localbrew.com>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "Website redesign quote?",
+      "date": "2026-02-23T16:20:00Z",
+      "body": "Hi there,\n\nWe're a small coffee roastery and our website is super outdated. We'd like to get a quote for a redesign. Nothing too fancy — just modern, mobile-friendly, and maybe an online store.\n\nNot in a rush but would love to get started in the next month or two.\n\nThanks!\nMaria",
+      "signature_parsed": {
+        "name": "Maria Gonzalez",
+        "title": null,
+        "company": "LocalBrew",
+        "email": "maria@localbrew.com",
+        "phone": null
+      },
+      "labels": ["INBOX"],
+      "is_reply": false
+    },
+    {
+      "email_id": "msg-gmail-007",
+      "from": "noreply@github.com",
+      "to": "hello@mysolobusiness.com",
+      "subject": "[GitHub] Security alert for your repository",
+      "date": "2026-02-26T03:12:00Z",
+      "body": "We found a potential security vulnerability in one of your dependencies...",
+      "signature_parsed": null,
+      "labels": ["INBOX", "UPDATES"],
+      "is_reply": false,
+      "_classification": "IGNORED — automated notification"
+    },
+    {
+      "email_id": "msg-gmail-008",
+      "from": "Marcus Rodriguez <marcus@cloudscale.ai>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "Re: CloudScale AI — Phase 2 discussion",
+      "date": "2026-02-27T11:20:00Z",
+      "body": "Hey!\n\nHope you're doing well. It's been a while since we wrapped up the ML pipeline project. The team loved your work.\n\nWe've been growing fast — just hit 50 enterprise clients and our inference API is buckling under the load. We need to re-architect the serving layer for 10x throughput.\n\nWould love to bring you back for Phase 2. Thinking $30K-$40K budget for this round. Can we reconnect this week?\n\nBest,\nMarcus Rodriguez\nCTO, CloudScale AI\nmarcus@cloudscale.ai\n(512) 555-0237",
+      "signature_parsed": {
+        "name": "Marcus Rodriguez",
+        "title": "CTO",
+        "company": "CloudScale AI",
+        "email": "marcus@cloudscale.ai",
+        "phone": "(512) 555-0237"
+      },
+      "labels": ["INBOX", "IMPORTANT"],
+      "is_reply": true,
+      "_past_client_match": {
+        "matched": true,
+        "crm_record": "inv_002 (paid $24,000) + inv_007 (overdue $12,000)",
+        "prior_engagement": "ML pipeline architecture — $24K, completed Aug 2025",
+        "days_since_last_contact": 72,
+        "total_lifetime_value": "$24,000 paid + $12,000 outstanding"
+      }
+    },
+    {
+      "email_id": "msg-gmail-009",
+      "from": "Lisa Kim <lisa@edplatform.co>",
+      "to": "hello@mysolobusiness.com",
+      "subject": "EdPlatform — new project, bigger scope",
+      "date": "2026-02-28T09:05:00Z",
+      "body": "Hi!\n\nLisa here from EdPlatform. We worked together last year on our assessment engine and it's been a game-changer for us.\n\nWe just closed our Series A and the board wants us to build a real-time collaboration feature — think Google Docs for student assignments. This is a much bigger project than last time.\n\nBudget is $40K-$50K and we'd need you for 3-4 months. You'd be our first call for this. Let me know if you're available!\n\nLisa Kim\nVP of Product, EdPlatform Inc\nlisa@edplatform.co\n(206) 555-0184",
+      "signature_parsed": {
+        "name": "Lisa Kim",
+        "title": "VP of Product",
+        "company": "EdPlatform Inc",
+        "email": "lisa@edplatform.co",
+        "phone": "(206) 555-0184"
+      },
+      "labels": ["INBOX", "IMPORTANT", "STARRED"],
+      "is_reply": false,
+      "_past_client_match": {
+        "matched": true,
+        "crm_record": "inv_004 (paid $15,000)",
+        "prior_engagement": "Assessment engine build — $15K, completed May 2025",
+        "days_since_last_contact": 120,
+        "total_lifetime_value": "$15,000 paid"
+      }
+    }
+  ],
+  "processed_leads": [
+    {
+      "lead_id": "sf-gmail-001",
+      "source": "gmail",
+      "timestamp": "2026-02-25T09:14:00Z",
+      "contact": {
+        "name": "Sarah Chen",
+        "email": "sarah.chen@brightpath.io",
+        "linkedin_url": null,
+        "company": "BrightPath",
+        "title": "VP of Product"
+      },
+      "raw_message": "Hi,\n\nI'm the VP of Product at BrightPath and we're looking for a freelance developer to build out an analytics dashboard for our SaaS platform. We have a tight deadline — need an MVP by end of March.\n\nOur budget is around $15K-$20K for this phase. We're using React + Node on the frontend and would love someone who can own the full stack.\n\nCan we hop on a call this week?\n\nBest,\nSarah Chen\nVP of Product, BrightPath\nsarah.chen@brightpath.io\n(415) 555-0142",
+      "intent_score": 9,
+      "lead_type": "hot",
+      "action": "propose",
+      "detection_metadata": {
+        "urgency_signals": ["tight deadline", "end of March", "ASAP"],
+        "budget_signals": ["$15K-$20K"],
+        "sender_seniority": "VP",
+        "specificity": "high — named tech stack, defined scope, clear deliverable",
+        "summary": "VP at SaaS company needs freelance full-stack developer for analytics dashboard MVP by end of March. Budget $15K-$20K."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-002",
+      "source": "gmail",
+      "timestamp": "2026-02-24T14:37:00Z",
+      "contact": {
+        "name": "James Okafor",
+        "email": "james@naijalogistics.com",
+        "linkedin_url": null,
+        "company": "NaijaLogistics",
+        "title": "CEO"
+      },
+      "raw_message": "Hello,\n\nI found your profile through a colleague's recommendation. We're a mid-size logistics company based in Lagos with operations in 4 West African countries.\n\nWe're struggling with our supply chain visibility and think we need a custom solution. Not sure what this would cost but we have budget allocated for Q2.\n\nWould love to discuss.\n\nRegards,\nJames Okafor\nCEO, NaijaLogistics\njames@naijalogistics.com",
+      "intent_score": 7,
+      "lead_type": "hot",
+      "action": "propose",
+      "detection_metadata": {
+        "urgency_signals": [],
+        "budget_signals": ["budget allocated for Q2"],
+        "sender_seniority": "CEO",
+        "specificity": "medium — clear pain point but undefined scope",
+        "summary": "CEO of mid-size logistics company in Lagos seeking custom supply chain visibility solution. Budget allocated for Q2."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-003",
+      "source": "gmail",
+      "timestamp": "2026-02-26T11:02:00Z",
+      "contact": {
+        "name": "Emily Watson",
+        "email": "emily.w@greenvine.co",
+        "linkedin_url": null,
+        "company": "GreenVine",
+        "title": null
+      },
+      "raw_message": "Hey!\n\nLoved your article on API design patterns. I'm a solo founder building a marketplace for sustainable goods and I'm hitting a wall with our API architecture.\n\nDo you do consulting or coaching? I just need someone to review what we have and point us in the right direction. Maybe 5-10 hours of your time.\n\nThanks,\nEmily",
+      "intent_score": 5,
+      "lead_type": "warm",
+      "action": "nurture",
+      "detection_metadata": {
+        "urgency_signals": [],
+        "budget_signals": [],
+        "sender_seniority": "Founder (solo)",
+        "specificity": "medium — specific problem (API architecture) but small scope (5-10 hrs)",
+        "summary": "Solo founder of sustainable goods marketplace needs API architecture review. Small engagement — 5-10 hours of consulting."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-004",
+      "source": "gmail",
+      "timestamp": "2026-02-27T08:45:00Z",
+      "contact": {
+        "name": "David Park",
+        "email": "dpark@summitventures.vc",
+        "linkedin_url": null,
+        "company": "Summit Ventures",
+        "title": "Partner"
+      },
+      "raw_message": "Hi,\n\nI'm a partner at Summit Ventures. One of our portfolio companies (Series A, fintech) is looking for a senior engineer to help them ship a critical feature by Friday. They're willing to pay a premium rate.\n\nThis is urgent — can you chat today?\n\nDavid Park\nPartner, Summit Ventures\ndpark@summitventures.vc\n(650) 555-0198",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "propose",
+      "detection_metadata": {
+        "urgency_signals": ["urgent", "by Friday", "can you chat today"],
+        "budget_signals": ["premium rate"],
+        "sender_seniority": "Partner (VC)",
+        "specificity": "high — immediate need, willingness to pay premium, fintech Series A",
+        "summary": "VC partner needs senior engineer for portfolio company (Series A fintech) to ship critical feature by Friday. Premium rate. Extremely urgent."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-005",
+      "source": "gmail",
+      "timestamp": "2026-02-23T16:20:00Z",
+      "contact": {
+        "name": "Maria Gonzalez",
+        "email": "maria@localbrew.com",
+        "linkedin_url": null,
+        "company": "LocalBrew",
+        "title": null
+      },
+      "raw_message": "Hi there,\n\nWe're a small coffee roastery and our website is super outdated. We'd like to get a quote for a redesign. Nothing too fancy — just modern, mobile-friendly, and maybe an online store.\n\nNot in a rush but would love to get started in the next month or two.\n\nThanks!\nMaria",
+      "intent_score": 4,
+      "lead_type": "warm",
+      "action": "nurture",
+      "detection_metadata": {
+        "urgency_signals": [],
+        "budget_signals": [],
+        "sender_seniority": "unknown",
+        "specificity": "low-medium — general redesign request, no timeline pressure, small business",
+        "summary": "Small coffee roastery owner looking for website redesign with online store. No urgency. Likely low budget."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-006",
+      "source": "gmail",
+      "timestamp": "2026-02-27T11:20:00Z",
+      "contact": {
+        "name": "Marcus Rodriguez",
+        "email": "marcus@cloudscale.ai",
+        "linkedin_url": "https://linkedin.com/in/marcus-rodriguez-cloudscale",
+        "company": "CloudScale AI",
+        "title": "CTO"
+      },
+      "raw_message": "Hey!\n\nHope you're doing well. It's been a while since we wrapped up the ML pipeline project. The team loved your work.\n\nWe've been growing fast — just hit 50 enterprise clients and our inference API is buckling under the load. We need to re-architect the serving layer for 10x throughput.\n\nWould love to bring you back for Phase 2. Thinking $30K-$40K budget for this round. Can we reconnect this week?\n\nBest,\nMarcus Rodriguez\nCTO, CloudScale AI\nmarcus@cloudscale.ai\n(512) 555-0237",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "upsell",
+      "is_past_client": true,
+      "detection_metadata": {
+        "urgency_signals": ["this week"],
+        "budget_signals": ["$30K-$40K"],
+        "sender_seniority": "CTO",
+        "specificity": "high — clear technical need (10x throughput), defined budget, references past work",
+        "summary": "PAST CLIENT returning. CTO at CloudScale AI wants Phase 2 — re-architect ML inference API for 10x throughput. Budget $30K-$40K.",
+        "past_client_context": {
+          "prior_invoice_ids": ["inv_002", "inv_007"],
+          "prior_engagement_summary": "ML pipeline architecture — $24K paid, completed Aug 2025",
+          "outstanding_balance": "$12,000 (inv_007 overdue)",
+          "lifetime_value": "$36,000",
+          "days_since_last_contact": 72,
+          "relationship_quality": "strong — 'team loved your work'"
+        }
+      }
+    },
+    {
+      "lead_id": "sf-gmail-007",
+      "source": "gmail",
+      "timestamp": "2026-02-28T09:05:00Z",
+      "contact": {
+        "name": "Lisa Kim",
+        "email": "lisa@edplatform.co",
+        "linkedin_url": "https://linkedin.com/in/lisa-kim-edplatform",
+        "company": "EdPlatform Inc",
+        "title": "VP of Product"
+      },
+      "raw_message": "Hi!\n\nLisa here from EdPlatform. We worked together last year on our assessment engine and it's been a game-changer for us.\n\nWe just closed our Series A and the board wants us to build a real-time collaboration feature — think Google Docs for student assignments. This is a much bigger project than last time.\n\nBudget is $40K-$50K and we'd need you for 3-4 months. You'd be our first call for this. Let me know if you're available!\n\nLisa Kim\nVP of Product, EdPlatform Inc\nlisa@edplatform.co\n(206) 555-0184",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "upsell",
+      "is_past_client": true,
+      "detection_metadata": {
+        "urgency_signals": [],
+        "budget_signals": ["$40K-$50K", "3-4 months"],
+        "sender_seniority": "VP",
+        "specificity": "high — defined project (real-time collab), clear budget, timeline, references past success",
+        "summary": "PAST CLIENT returning. VP of Product at EdPlatform wants real-time collaboration feature build. Budget $40K-$50K over 3-4 months. Series A just closed.",
+        "past_client_context": {
+          "prior_invoice_ids": ["inv_004"],
+          "prior_engagement_summary": "Assessment engine build — $15K paid, completed May 2025",
+          "outstanding_balance": "$0",
+          "lifetime_value": "$15,000",
+          "days_since_last_contact": 120,
+          "relationship_quality": "excellent — 'game-changer', 'you'd be our first call'"
+        }
+      }
+    }
+  ],
+  "ignored_emails": [
+    {
+      "email_id": "msg-gmail-004",
+      "from": "no-reply@techcrunch.com",
+      "reason": "Newsletter / marketing email — automated sender, no business inquiry"
+    },
+    {
+      "email_id": "msg-gmail-007",
+      "from": "noreply@github.com",
+      "reason": "Automated notification — GitHub security alert, not a lead"
+    }
+  ]
+}

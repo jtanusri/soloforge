@@ -1,0 +1,107 @@
+{
+  "description": "Copy-paste-ready test inputs for the SoloForge Dashboard sidebar. Each input triggers a different pipeline path.",
+  "how_to_use": "Paste any 'input' value into the sidebar text field and click 'Run Pipeline'. The pipeline will process through all 4 stages: Research → Proposal → Invoice (approval gate) → Analysis.",
+  "test_scenarios": [
+    {
+      "scenario": "HOT LEAD — New business, high intent, large deal",
+      "input": "Priya Sharma, CTO at TechFusion — priya@techfusion.ai — needs fractional architect for microservices migration, Series B company ($18M raised), 3-6 month engagement",
+      "expected_behavior": {
+        "routing": "PROPOSE → HIGH priority → 30 min SLA → proposal_agent",
+        "research_stage": "LinkedIn search finds CTO profile, web search finds Series B news, Gmail shows no prior history",
+        "proposal_stage": "Premium package ($40K-$80K), references microservices expertise, 3-6 month timeline",
+        "invoice_stage": "Creates Skyfire invoice for ~$50,000, waits for human approval, then sends",
+        "analysis_stage": "Updates revenue metrics, adds to pipeline forecast, identifies no upsell (new client)"
+      },
+      "validates": ["Full 4-stage pipeline", "High intent scoring", "Premium pricing", "Skyfire invoice creation"]
+    },
+    {
+      "scenario": "HOT LEAD — Urgent, premium rate",
+      "input": "David Park, Partner at Summit Ventures — dpark@summitventures.vc — portfolio company needs senior engineer by Friday, premium rate, fintech Series A",
+      "expected_behavior": {
+        "routing": "PROPOSE → HIGH priority → 30 min SLA → proposal_agent",
+        "research_stage": "LinkedIn finds VC partner profile, web search finds fund info, urgency detected",
+        "proposal_stage": "Fast-turnaround proposal, premium rate positioning, $5K-$15K",
+        "invoice_stage": "Quick invoice, human approval gate, expedited",
+        "analysis_stage": "Adds to pipeline, notes urgency in insights"
+      },
+      "validates": ["Urgency detection", "VC intermediary handling", "Fast SLA compliance"]
+    },
+    {
+      "scenario": "WARM LEAD — Small scope, under $5K threshold",
+      "input": "Emily Watson, solo founder at GreenVine — emily.w@greenvine.co — needs API architecture review, 5-10 hours of consulting",
+      "expected_behavior": {
+        "routing": "NURTURE → MEDIUM priority → 2 hr SLA → nurture_agent",
+        "research_stage": "LinkedIn search, limited company data (solo founder), web search finds marketplace site",
+        "proposal_stage": "Should NOT generate a full proposal — nurture sequence instead",
+        "nurture_sequence": "3-touch email drip over 7 days: value email → case study → free consultation offer",
+        "analysis_stage": "Tagged as warm, not included in active pipeline revenue"
+      },
+      "validates": ["Nurture routing", "Sub-$5K deal detection", "3-touch email sequence", "Medium SLA"]
+    },
+    {
+      "scenario": "COLD LEAD — Disqualify",
+      "input": "Tom Bradley — tom@bradleyfarms.com — just looking around, might need a website someday",
+      "expected_behavior": {
+        "routing": "DISQUALIFY → LOW priority → human_review",
+        "research_stage": "Minimal data found — no LinkedIn, no company, no budget signals",
+        "action": "Tag as cold_browsing_no_intent, hold for review, no response needed"
+      },
+      "validates": ["Disqualification logic", "Cold lead tagging", "No wasted research time"]
+    },
+    {
+      "scenario": "UPSELL — Past client returning",
+      "input": "Chase upsell with past client Marcus Rodriguez at CloudScale AI — marcus@cloudscale.ai — wants Phase 2 ML inference re-architecture, $30K-$40K budget",
+      "expected_behavior": {
+        "routing": "UPSELL → HIGH priority → 30 min SLA → proposal_agent (SKIP RESEARCH)",
+        "research_stage": "SKIPPED — past client detected from CRM (inv_002: $24K paid, inv_007: $12K overdue)",
+        "proposal_stage": "Upsell proposal with prior context, references past ML pipeline work, bundles overdue $12K collection",
+        "invoice_stage": "Creates invoice for ~$35,000, includes upsell discount strategy",
+        "analysis_stage": "Updates LTV for CloudScale AI, moves from 'stale' to 'active' in upsell list"
+      },
+      "validates": ["Past client detection", "Research skip", "Upsell context injection", "Overdue collection bundling"]
+    },
+    {
+      "scenario": "UPSELL — Past client, major expansion",
+      "input": "Lisa Kim from EdPlatform Inc — lisa@edplatform.co — wants real-time collaboration feature, $40K-$50K, 3-4 months, Series A just closed",
+      "expected_behavior": {
+        "routing": "UPSELL → HIGH priority → 30 min SLA → proposal_agent (SKIP RESEARCH)",
+        "research_stage": "SKIPPED — past client detected (inv_004: $15K paid, assessment engine)",
+        "proposal_stage": "3x upsell proposal ($15K → $45K), references assessment engine success, Premium package",
+        "invoice_stage": "Creates invoice for ~$45,000",
+        "analysis_stage": "Updates LTV from $15K to $60K, highest-trust returning client flag"
+      },
+      "validates": ["3x upsell detection", "Past engagement reference", "Series A budget signal", "LTV growth tracking"]
+    },
+    {
+      "scenario": "WEBSITE LEAD — High intent with budget",
+      "input": "Raj Patel, CTO at CloudNova — raj@cloudnova.dev — multi-tenant SaaS platform for property management, needs backend architect, budget $40K-$60K, Q3 2026 launch",
+      "expected_behavior": {
+        "routing": "PROPOSE → HIGH priority → 30 min SLA → proposal_agent",
+        "research_stage": "LinkedIn finds CTO profile (ex-Zillow), web search finds seed round ($2.5M), company has 12 employees",
+        "proposal_stage": "Premium package, multi-tenant architecture specialization, mentorship angle for junior dev team",
+        "invoice_stage": "Creates invoice for ~$50,000",
+        "analysis_stage": "Adds $40K-$60K to pipeline forecast"
+      },
+      "validates": ["Website form lead processing", "Budget tier override (stated > inferred)", "C-suite bonus scoring"]
+    },
+    {
+      "scenario": "LINKEDIN LEAD — Referral with approved budget",
+      "input": "Anna Kozlov, VP of Engineering at SecureNet — referred by Jake Chen — needs API security architecture audit + gateway design, 3-month engagement, budget approved, Series C ($75M)",
+      "expected_behavior": {
+        "routing": "PROPOSE → HIGH priority → 30 min SLA → proposal_agent",
+        "research_stage": "LinkedIn finds VP profile (ex-CrowdStrike, NSA), web search finds Gartner Cool Vendor recognition",
+        "proposal_stage": "Premium package ($30K-$50K), references Jake Chen referral + Gartner recognition",
+        "invoice_stage": "Creates invoice for ~$40,000",
+        "analysis_stage": "High confidence deal — budget pre-approved, referral source"
+      },
+      "validates": ["LinkedIn DM processing", "Referral bonus scoring", "Mutual connection personalization"]
+    }
+  ],
+  "quick_test_matrix": {
+    "description": "Minimal inputs for rapid testing of each routing path",
+    "propose_path": "Jane Smith, VP of Engineering at TechNova Inc. - jane.smith@technova.io",
+    "nurture_path": "alex.kumar@startupxyz.com reached out about consulting help",
+    "upsell_path": "Chase upsell with past client Sarah Chen at DataFlow Labs",
+    "disqualify_path": "random.person@gmail.com — just browsing, no specific need"
+  }
+}

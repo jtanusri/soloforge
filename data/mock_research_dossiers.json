@@ -1,0 +1,399 @@
+{
+  "description": "SoloForge Research Agent — Complete Lead Dossiers built from Unified Lead Objects. Aligned with LeadDossier Pydantic model + extended fields for the full dossier spec.",
+  "dossiers": [
+    {
+      "_lead_id": "sf-gmail-001",
+      "_source": "gmail",
+      "name": "Sarah Chen",
+      "company": "BrightPath",
+      "role": "VP of Product",
+      "email": "sarah.chen@brightpath.io",
+      "linkedin_url": "https://linkedin.com/in/sarahchen-brightpath",
+      "industry": "SaaS / Business Analytics",
+      "company_size": "35 employees",
+      "pain_points": [
+        "Need analytics dashboard MVP fast — current tooling doesn't meet customer demands for customization",
+        "Small engineering team (likely 8-12 devs) stretched thin across product, infrastructure, and new features",
+        "Expanding to European market adds GDPR compliance complexity that further strains team bandwidth"
+      ],
+      "recent_activity": [
+        "BrightPath raises $12M Series A led by Accel (TechCrunch, Jan 2026)",
+        "BrightPath expands into European market with London office (Dec 2025)",
+        "Sarah posted: 'We just hit 500 paying customers! The journey from 0 to PMF is brutal but worth it.'",
+        "Sarah posted: 'Hot take: most SaaS dashboards are built for investors, not users. We're changing that.'"
+      ],
+      "budget_signals": "$15K-$20K stated directly in email. Series A funding ($12M) means budget is available for critical hires.",
+      "competitor_tools": ["Mixpanel", "Amplitude", "Heap", "PostHog"],
+      "data_sources": ["gmail", "linkedin", "web_search"],
+      "confidence_score": 0.92,
+      "raw_input": "Sarah Chen <sarah.chen@brightpath.io> — Need help building a SaaS dashboard — ASAP",
+      "researched_at": "2026-02-25T09:25:00Z",
+      "extended_dossier": {
+        "contact_deep_dive": {
+          "tenure_current_role": "2 years 3 months",
+          "background": "Former PM at Salesforce (4 years), product lead at a YC startup. Stanford MBA. Deep SaaS background.",
+          "skills_endorsed": ["Product Strategy", "SaaS", "Analytics", "Data Visualization", "Agile"]
+        },
+        "company_intel": {
+          "website": "https://brightpath.io",
+          "founded": "2023",
+          "funding_stage": "Series A ($12M raised, led by Accel)",
+          "tech_stack_inferred": ["React (confirmed)", "Node.js (confirmed)", "AWS", "PostgreSQL", "Datadog"],
+          "hiring_signals": ["3 open roles: Senior Frontend Engineer, Data Engineer, DevOps Engineer", "No senior full-stack role posted — gap the solopreneur can fill"],
+          "recent_news": [
+            "Series A raise $12M (Jan 2026)",
+            "European expansion — London office (Dec 2025)"
+          ]
+        },
+        "what_they_lose_if_unsolved": "Customers churn to competitors with better analytics. Series A runway pressure means delayed dashboard = delayed revenue growth.",
+        "what_theyve_tried": "Likely tried using off-the-shelf embedded analytics (Metabase, Retool) but found them too generic for their branded experience.",
+        "personalization_hooks": [
+          "Reference her LinkedIn post about dashboards being 'built for investors, not users' — align proposal with user-centric design",
+          "Mention their recent Series A and European expansion as proof this is a critical growth inflection point"
+        ],
+        "estimated_deal_value": "$15,000 - $20,000",
+        "recommended_package": "Standard",
+        "talking_points": [
+          "Full-stack ownership — no need to split the work across multiple hires",
+          "React + Node expertise means zero ramp-up time on their stack",
+          "Experience building analytics dashboards for SaaS products",
+          "Can deliver MVP within their March timeline with weekly demos"
+        ],
+        "risk_flags": [
+          "Tight deadline (end of March) — scope creep risk is high",
+          "VP-level contact but may not have final budget authority (CFO/CEO approval needed?)"
+        ]
+      }
+    },
+    {
+      "_lead_id": "sf-gmail-004",
+      "_source": "gmail",
+      "name": "David Park",
+      "company": "Summit Ventures",
+      "role": "Partner",
+      "email": "dpark@summitventures.vc",
+      "linkedin_url": "https://linkedin.com/in/davidpark-summitvc",
+      "industry": "Venture Capital",
+      "company_size": "25 employees",
+      "pain_points": [
+        "Portfolio company has a critical shipping deadline that existing team cannot meet",
+        "Friday deadline implies a demo, investor update, or customer commitment that cannot slip",
+        "VC partner personally reaching out = high-priority for the fund, not just the company"
+      ],
+      "recent_activity": [
+        "Summit Ventures closes Fund III at $200M (Jan 2026)",
+        "Portfolio company PayGrid (Series A fintech) expanding to 5 new markets",
+        "David posted: 'The best founders I've backed share one trait: they ship fast and iterate faster.'",
+        "David posted: 'Summit portfolio update: 3 companies raised follow-on rounds in Q1.'"
+      ],
+      "budget_signals": "Premium rate offered explicitly. VC fund backing — budget is not the constraint, speed is.",
+      "competitor_tools": [],
+      "data_sources": ["gmail", "linkedin", "web_search"],
+      "confidence_score": 0.85,
+      "raw_input": "David Park <dpark@summitventures.vc> — Portfolio company needs technical help — urgent",
+      "researched_at": "2026-02-27T09:00:00Z",
+      "extended_dossier": {
+        "contact_deep_dive": {
+          "tenure_current_role": "5 years",
+          "background": "Former engineering director at Square. Stanford CS undergrad. Focuses on fintech and developer tools investments.",
+          "skills_endorsed": ["Venture Capital", "FinTech", "Engineering Leadership", "Due Diligence"]
+        },
+        "company_intel": {
+          "website": "https://summitventures.vc",
+          "founded": "2015",
+          "funding_stage": "N/A — VC firm. $500M AUM across 3 funds.",
+          "portfolio_company_context": {
+            "likely_company": "PayGrid (Series A fintech)",
+            "likely_need": "Senior engineer to ship critical feature under extreme time pressure",
+            "tech_stack_guess": ["Python or Node.js", "PostgreSQL", "AWS", "React"],
+            "urgency": "EXTREME — Friday deadline, premium rate offered"
+          }
+        },
+        "what_they_lose_if_unsolved": "Portfolio company misses a critical milestone. Could impact follow-on fundraising, customer commitments, or investor confidence.",
+        "what_theyve_tried": "Likely tried internal team first, possibly reached out to other freelancers. VC partner emailing directly means they're at last resort.",
+        "personalization_hooks": [
+          "Reference David's background at Square — shared fintech expertise builds instant credibility",
+          "Mention understanding the urgency of portfolio company milestones from an investor's perspective"
+        ],
+        "estimated_deal_value": "$5,000 - $15,000",
+        "recommended_package": "Premium",
+        "talking_points": [
+          "Available to start immediately — can block calendar for the rest of the week",
+          "Fintech experience means understanding compliance and security requirements inherently",
+          "Have shipped under similar time pressure before",
+          "Can scope the work today and start coding by tomorrow morning"
+        ],
+        "risk_flags": [
+          "Extremely tight timeline — may be an unrealistic ask depending on feature complexity",
+          "Working through a VC intermediary — need direct contact with the engineering team ASAP",
+          "Premium rate expectation but unclear what 'premium' means — clarify rate before starting"
+        ]
+      }
+    },
+    {
+      "_lead_id": "sf-li-001",
+      "_source": "linkedin",
+      "name": "Priya Sharma",
+      "company": "TechFusion",
+      "role": "CTO",
+      "email": "priya@techfusion.ai",
+      "linkedin_url": "https://linkedin.com/in/priya-sharma-techfusion",
+      "industry": "HR Technology / AI",
+      "company_size": "85 employees",
+      "pain_points": [
+        "Monolith-to-microservices migration is blocking their ability to scale with new funding",
+        "Hiring 20 engineers means onboarding complexity — need architecture that new devs can understand quickly",
+        "AI-powered product requires clean service boundaries between ML inference and core business logic"
+      ],
+      "recent_activity": [
+        "TechFusion closes $18M Series B led by Andreessen Horowitz (Feb 2026)",
+        "TechFusion named to Forbes AI 50 list (Jan 2026)",
+        "Priya posted: 'Excited to announce our Series B! $18M to transform how companies hire with AI.'",
+        "Priya posted: 'The hardest part of scaling isn't the code — it's the people. Hiring 20 engineers in Q1.'"
+      ],
+      "budget_signals": "Series B ($18M) just closed. Hiring 20 engineers at $150K+ avg = significant engineering budget. Fractional architect is a fraction of a full-time hire.",
+      "competitor_tools": ["HireVue", "Pymetrics", "Eightfold.ai", "SeekOut"],
+      "data_sources": ["linkedin", "web_search"],
+      "confidence_score": 0.95,
+      "raw_input": "LinkedIn DM from Priya Sharma, CTO at TechFusion — fractional architect for microservices migration",
+      "researched_at": "2026-02-26T15:45:00Z",
+      "extended_dossier": {
+        "contact_deep_dive": {
+          "tenure_current_role": "3 years (co-founded)",
+          "background": "Ex-Google Staff Engineer (6 years), Stripe (3 years). Deep distributed systems expertise. Published papers on microservices patterns.",
+          "skills_endorsed": ["Distributed Systems", "Microservices", "System Design", "AI/ML", "Team Building"]
+        },
+        "company_intel": {
+          "website": "https://techfusion.ai",
+          "founded": "2022",
+          "funding_stage": "Series B ($18M, led by Andreessen Horowitz)",
+          "tech_stack_inferred": ["Python (ML services)", "Java/Kotlin (backend)", "React + TypeScript (frontend)", "Kubernetes on AWS", "PostgreSQL + Redis + Kafka"],
+          "hiring_signals": ["20 engineering roles open", "Hiring: Senior Backend Engineer, ML Engineer, DevOps Lead", "No Solutions Architect posted — gap a fractional architect fills"],
+          "recent_news": [
+            "Series B $18M close (Feb 2026)",
+            "Forbes AI 50 list (Jan 2026)",
+            "Hiring 20 engineers in Q1 2026"
+          ]
+        },
+        "what_they_lose_if_unsolved": "Series B runway burns while engineering velocity stagnates. Competitors like Eightfold.ai move faster. New hires onboard into messy codebase and slow down further.",
+        "what_theyve_tried": "CTO likely attempted initial migration planning internally but recognized they need dedicated architectural leadership to execute at scale.",
+        "personalization_hooks": [
+          "Reference the LinkedIn post about microservices migration patterns that prompted her to reach out — she literally said it resonated",
+          "Acknowledge the Series B milestone and frame the engagement as helping them capitalize on this growth moment"
+        ],
+        "estimated_deal_value": "$40,000 - $80,000",
+        "recommended_package": "Premium",
+        "talking_points": [
+          "Fractional architect model = senior architectural leadership without a $300K+ full-time hire",
+          "3-6 month engagement aligns with their Series B execution timeline",
+          "Can establish architectural patterns that their 20 new hires will follow",
+          "Experience with monolith-to-microservices migrations in production",
+          "Familiar with their likely tech stack (Java/Kotlin, Kafka, K8s)"
+        ],
+        "risk_flags": [
+          "CTO is ex-Google with deep distributed systems knowledge — must be collaborative, not prescriptive",
+          "Large-scale migration with expanding team = scope could balloon significantly",
+          "Series B pressure means high expectations for velocity and measurable impact"
+        ]
+      }
+    },
+    {
+      "_lead_id": "sf-li-003",
+      "_source": "linkedin",
+      "name": "Anna Kozlov",
+      "company": "SecureNet",
+      "role": "VP of Engineering",
+      "email": "anna.kozlov@securenet.io",
+      "linkedin_url": "https://linkedin.com/in/anna-kozlov-securenet",
+      "industry": "Cybersecurity / API Security",
+      "company_size": "320 employees",
+      "pain_points": [
+        "Launching a brand new product line (API gateway) — architecture must be secure-by-design from day one",
+        "Gartner Cool Vendor recognition raises the bar — any security product will be scrutinized by enterprise buyers",
+        "VP-level reaching out personally + referral = internal team lacks specific API gateway architecture expertise"
+      ],
+      "recent_activity": [
+        "SecureNet named Gartner Cool Vendor in API Security (Jan 2026)",
+        "SecureNet launching new API gateway security product line (Q2 2026)",
+        "Anna posted: 'Zero trust isn't just a buzzword — it's how we build everything at SecureNet.'",
+        "Anna posted: 'Thrilled to share that SecureNet was named a Gartner Cool Vendor in API Security.'"
+      ],
+      "budget_signals": "Budget is approved (stated explicitly). Series C company ($75M raised) with 320 employees — enterprise-grade budgets.",
+      "competitor_tools": ["Salt Security", "Noname Security", "Traceable AI", "42Crunch"],
+      "data_sources": ["linkedin", "web_search"],
+      "confidence_score": 0.93,
+      "raw_input": "LinkedIn DM from Anna Kozlov, VP Eng at SecureNet — API security architecture audit + gateway design",
+      "researched_at": "2026-02-25T10:10:00Z",
+      "extended_dossier": {
+        "contact_deep_dive": {
+          "tenure_current_role": "4 years",
+          "background": "Ex-CrowdStrike (5 years), Cisco Security (3 years), NSA (2 years). Carnegie Mellon MS in Information Security.",
+          "skills_endorsed": ["API Security", "Zero Trust Architecture", "Threat Modeling", "Cloud Security", "Team Leadership"]
+        },
+        "company_intel": {
+          "website": "https://securenet.io",
+          "founded": "2019",
+          "funding_stage": "Series C ($75M raised total)",
+          "tech_stack_inferred": ["Go (core security services)", "Python (ML threat detection)", "Kubernetes", "Envoy/Istio (service mesh)", "Kafka", "PostgreSQL + ClickHouse"],
+          "hiring_signals": ["Hiring API Security Engineer and Senior Backend Developer", "Both roles align with API gateway product launch"],
+          "recent_news": [
+            "Gartner Cool Vendor recognition (Jan 2026)",
+            "New API gateway product line launching Q2 2026",
+            "SOC 2 Type II compliance offering expanded"
+          ]
+        },
+        "what_they_lose_if_unsolved": "New product launch delays. Competitors like Salt Security capture the API gateway market. Enterprise deals that depend on the new product slip.",
+        "what_theyve_tried": "Internal security team designed initial architecture but wants external validation and specialized API gateway expertise.",
+        "personalization_hooks": [
+          "Mention Jake Chen (mutual connection/referral) — builds trust immediately",
+          "Reference the Gartner Cool Vendor recognition — shows you've done homework on their competitive landscape"
+        ],
+        "estimated_deal_value": "$30,000 - $50,000",
+        "recommended_package": "Premium",
+        "talking_points": [
+          "API security architecture audit + secure-by-design gateway = high-stakes consulting that justifies expert rates",
+          "3-month engagement with clear deliverables: architecture review, threat model, implementation roadmap",
+          "Can work alongside internal team to upskill while delivering",
+          "Understanding of enterprise security compliance (SOC 2, ISO 27001) adds value beyond pure engineering"
+        ],
+        "risk_flags": [
+          "Cybersecurity company — internal team's standards will be extremely high",
+          "VP-level engagement but may need CISO or CTO sign-off for budget",
+          "NDA and security clearance requirements likely — may slow onboarding"
+        ]
+      }
+    },
+    {
+      "_lead_id": "sf-web-001",
+      "_source": "website",
+      "name": "Raj Patel",
+      "company": "CloudNova",
+      "role": "CTO & Co-Founder",
+      "email": "raj@cloudnova.dev",
+      "linkedin_url": "https://linkedin.com/in/rajpatel-cloudnova",
+      "industry": "PropTech / SaaS",
+      "company_size": "12 employees",
+      "pain_points": [
+        "3 junior devs without senior architectural guidance — multi-tenancy, data isolation, and scaling decisions being made without experience",
+        "Seed-stage startup targeting Q3 launch — architectural missteps now will be extremely expensive to fix later",
+        "Competing against well-funded incumbents like AppFolio — tech architecture must be a competitive advantage"
+      ],
+      "recent_activity": [
+        "CloudNova closes $2.5M seed round (Oct 2025)",
+        "CloudNova onboards first 50 beta customers across California",
+        "Raj posted: 'CloudNova is making property management simple for the next generation of landlords.'",
+        "Raj posted: 'Hiring junior developers who are hungry to learn. If you know React and want to build something real, DM me.'"
+      ],
+      "budget_signals": "$40K-$60K stated directly in form submission. Seed funding ($2.5M) means budget exists but is precious.",
+      "competitor_tools": ["AppFolio", "Buildium", "Propertyware", "RentManager"],
+      "data_sources": ["website_form", "linkedin", "web_search"],
+      "confidence_score": 0.90,
+      "raw_input": "Website form: Raj Patel, raj@cloudnova.dev, CloudNova — multi-tenant SaaS backend architecture",
+      "researched_at": "2026-02-26T13:40:00Z",
+      "extended_dossier": {
+        "contact_deep_dive": {
+          "tenure_current_role": "1 year 6 months",
+          "background": "Former senior engineer at Zillow (4 years). Built property management features at scale. UC Berkeley CS grad.",
+          "skills_endorsed": ["Cloud Architecture", "AWS", "React", "Node.js", "Property Technology"]
+        },
+        "company_intel": {
+          "website": "https://cloudnova.dev",
+          "founded": "2024",
+          "funding_stage": "Seed ($2.5M, angel round)",
+          "tech_stack_inferred": ["React (confirmed)", "Node.js (confirmed)", "AWS (CTO background + cloud-native)", "PostgreSQL (multi-tenant data)", "Docker/Kubernetes"],
+          "hiring_signals": ["Hiring junior React developers — lacks senior capacity", "Small team of 3 junior devs needs leadership"],
+          "recent_news": [
+            "Seed round $2.5M (Oct 2025)",
+            "50 beta customers onboarded in California"
+          ]
+        },
+        "what_they_lose_if_unsolved": "Junior devs build fragile architecture. Q3 launch slips. Seed runway burns. Competitors with better tech win the market.",
+        "what_theyve_tried": "CTO likely tried architecting solo but recognized multi-tenant SaaS at scale needs experienced guidance beyond solo capacity.",
+        "personalization_hooks": [
+          "Reference his Zillow background — acknowledge he understands property tech deeply, the need is specifically backend architecture at scale",
+          "Mention the junior dev hiring post — frame engagement as accelerating their team, not replacing them"
+        ],
+        "estimated_deal_value": "$40,000 - $60,000",
+        "recommended_package": "Premium",
+        "talking_points": [
+          "Multi-tenant SaaS architecture is a specialization — getting it right at the beginning saves 10x the cost of fixing later",
+          "Can mentor the junior dev team while building the architectural foundation",
+          "Experience with AWS and the React/Node stack means zero ramp-up",
+          "Will deliver architectural decision records (ADRs) so the team can maintain and extend independently"
+        ],
+        "risk_flags": [
+          "Seed-stage budget ($40K-$60K is significant for a $2.5M raise) — may need phased engagement",
+          "CTO is technical and hands-on — need to be collaborative, not directive",
+          "Q3 launch is ambitious for a 12-person company building multi-tenant SaaS from scratch"
+        ]
+      }
+    },
+    {
+      "_lead_id": "sf-li-005",
+      "_source": "linkedin",
+      "name": "Fatima Al-Rashid",
+      "company": "LogistiQA",
+      "role": "COO",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/fatima-al-rashid-logistiqa",
+      "industry": "Supply Chain / Logistics Technology",
+      "company_size": "38 employees",
+      "pain_points": [
+        "Building real-time supply chain tracking from scratch — event-driven architecture critical for thousands of concurrent shipment updates",
+        "Expanding across 3 GCC countries means multi-region deployment, data residency requirements, and varying regulatory compliance",
+        "50 enterprise clients already onboarded — system must be production-grade and reliable, not a prototype"
+      ],
+      "recent_activity": [
+        "LogistiQA raises $8M Series A (Nov 2025)",
+        "LogistiQA partners with Dubai Ports World for container tracking pilot (Jan 2026)",
+        "LogistiQA expands to Saudi Arabia and Bahrain (Feb 2026)",
+        "Fatima posted: 'Dubai is becoming the #1 hub for logistics tech in the Middle East.'",
+        "Fatima posted: 'LogistiQA just onboarded our 50th enterprise client. The GCC supply chain revolution is real.'"
+      ],
+      "budget_signals": "Series A ($8M) recently raised. Hiring Solutions Architect + Senior Backend Engineer = significant engineering investment planned.",
+      "competitor_tools": ["FourKites", "project44", "Transporeon", "Shipa Freight"],
+      "data_sources": ["linkedin", "web_search"],
+      "confidence_score": 0.91,
+      "raw_input": "LinkedIn DM from Fatima Al-Rashid, COO at LogistiQA — event-driven backend for real-time supply chain tracking",
+      "researched_at": "2026-02-28T07:20:00Z",
+      "extended_dossier": {
+        "contact_deep_dive": {
+          "tenure_current_role": "2 years",
+          "background": "Ex-Amazon (4 years, logistics ops), Aramex (3 years), McKinsey (2 years consulting). INSEAD MBA. Deep supply chain and operations expertise.",
+          "skills_endorsed": ["Supply Chain Management", "Operations", "Strategic Planning", "Enterprise Sales", "Logistics"]
+        },
+        "company_intel": {
+          "website": "https://logistiqa.com",
+          "founded": "2023",
+          "funding_stage": "Series A ($8M raised)",
+          "tech_stack_inferred": ["Python (backend)", "React or Vue.js (frontend)", "AWS or Azure (Middle East regions)", "Apache Kafka (event streaming)", "PostgreSQL + TimescaleDB (time-series)", "Redis (caching)"],
+          "hiring_signals": ["Hiring Senior Backend Engineer and Solutions Architect", "Both roles directly related to real-time tracking system build"],
+          "recent_news": [
+            "Series A $8M (Nov 2025)",
+            "Dubai Ports World partnership (Jan 2026)",
+            "Expansion to Saudi Arabia + Bahrain (Feb 2026)"
+          ]
+        },
+        "what_they_lose_if_unsolved": "Enterprise clients like Dubai Ports World expect reliability. System failures damage credibility with government-scale clients. Competitors like FourKites already have mature platforms.",
+        "what_theyve_tried": "Internal team built initial platform but lacks event-driven architecture expertise for the real-time tracking layer.",
+        "personalization_hooks": [
+          "Reference the API World conference talk on event-driven architecture — she specifically mentioned it",
+          "Mention the Dubai Ports World partnership as evidence of the scale and importance of getting the architecture right"
+        ],
+        "estimated_deal_value": "$35,000 - $60,000",
+        "recommended_package": "Premium",
+        "talking_points": [
+          "Event-driven architecture with Kafka is a specialization — critical for real-time tracking at scale",
+          "4-month engagement gives time to design, implement core patterns, and hand off to internal team",
+          "Experience with multi-region deployments and data residency compliance",
+          "Deliverables: architecture design, Kafka topology, event schemas, core service implementation, handoff documentation"
+        ],
+        "risk_flags": [
+          "Time zone difference (Dubai = UTC+4) — need async collaboration patterns",
+          "GCC regulatory requirements may add complexity not initially scoped",
+          "COO-level contact but engineering decisions may need CTO approval (if CTO exists)"
+        ]
+      }
+    }
+  ]
+}

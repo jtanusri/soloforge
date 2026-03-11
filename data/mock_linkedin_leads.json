@@ -1,0 +1,320 @@
+{
+  "description": "SoloForge LinkedIn Lead Processor — Raw DMs via Composio with full profile enrichment and scoring",
+  "raw_dms": [
+    {
+      "dm_id": "li-dm-001",
+      "sender_profile_url": "https://linkedin.com/in/priya-sharma-techfusion",
+      "sender_name": "Priya Sharma",
+      "sender_headline": "CTO at TechFusion | Building AI-powered HR tools | Ex-Google",
+      "message": "Hey! I came across your post about microservices migration patterns and it really resonated. We're at TechFusion and going through exactly that transition right now.\n\nWe just closed our Series B ($18M) and are scaling fast — but our monolith is holding us back. Looking for someone who can come in as a fractional architect for 3-6 months to lead the migration.\n\nWould you be open to chatting this week?",
+      "timestamp": "2026-02-26T15:30:00Z",
+      "is_connection": true,
+      "mutual_connections": 4,
+      "profile_data": {
+        "current_role": "CTO",
+        "current_company": "TechFusion",
+        "company_size": "51-200 employees",
+        "industry": "HR Technology",
+        "years_experience": 14,
+        "previous_companies": ["Google", "Stripe", "Palantir"],
+        "education": "Stanford University — MS Computer Science",
+        "recent_posts": [
+          "Excited to announce our Series B! $18M to transform how companies hire with AI.",
+          "The hardest part of scaling isn't the code — it's the people. Hiring 20 engineers in Q1."
+        ],
+        "skills": ["System Design", "AI/ML", "Cloud Architecture", "Team Leadership"],
+        "company_hiring": true,
+        "company_hiring_roles": ["Senior Backend Engineer", "ML Engineer", "DevOps Lead"]
+      }
+    },
+    {
+      "dm_id": "li-dm-002",
+      "sender_profile_url": "https://linkedin.com/in/michael-torres-eduspark",
+      "sender_name": "Michael Torres",
+      "sender_headline": "Founder & CEO at EduSpark | EdTech for underserved communities",
+      "message": "Hi! I've been following your content for a while. Love what you share about building robust APIs.\n\nI'm building EduSpark — a platform that connects tutors with students in underserved areas. We just got accepted into Y Combinator W26 batch and need to rebuild our MVP properly before demo day.\n\nAny chance you take on short-term projects? We'd need about 6-8 weeks of intense work.",
+      "timestamp": "2026-02-27T10:15:00Z",
+      "is_connection": false,
+      "mutual_connections": 1,
+      "profile_data": {
+        "current_role": "Founder & CEO",
+        "current_company": "EduSpark",
+        "company_size": "2-10 employees",
+        "industry": "EdTech / Social Impact",
+        "years_experience": 8,
+        "previous_companies": ["Khan Academy", "Teach For America"],
+        "education": "MIT — BS Computer Science",
+        "recent_posts": [
+          "We got into YC W26!! Grateful for the opportunity to scale EduSpark's mission.",
+          "500 students connected with tutors this month. Every single one matters."
+        ],
+        "skills": ["Product Management", "Education Technology", "Fundraising"],
+        "company_hiring": false,
+        "company_hiring_roles": [],
+        "company_funding": "Y Combinator W26 — pre-seed/seed stage"
+      }
+    },
+    {
+      "dm_id": "li-dm-003",
+      "sender_profile_url": "https://linkedin.com/in/anna-kozlov-securenet",
+      "sender_name": "Anna Kozlov",
+      "sender_headline": "VP of Engineering at SecureNet | Cybersecurity",
+      "message": "Hi,\n\nOur mutual connection Jake Chen recommended I reach out to you. We're launching a new product line at SecureNet and need someone with deep API security expertise to audit our architecture and help us build a secure-by-design API gateway.\n\nThis would be a 3-month engagement. We need someone who can start within the next 2 weeks. Budget is approved — just need to find the right person.\n\nLet me know if you're available for a quick call.",
+      "timestamp": "2026-02-25T09:50:00Z",
+      "is_connection": false,
+      "mutual_connections": 2,
+      "profile_data": {
+        "current_role": "VP of Engineering",
+        "current_company": "SecureNet",
+        "company_size": "201-500 employees",
+        "industry": "Cybersecurity",
+        "years_experience": 16,
+        "previous_companies": ["CrowdStrike", "Cisco", "NSA"],
+        "education": "Carnegie Mellon University — MS Information Security",
+        "recent_posts": [
+          "Zero trust isn't just a buzzword — it's how we build everything at SecureNet.",
+          "Thrilled to share that SecureNet was named a Gartner Cool Vendor in API Security."
+        ],
+        "skills": ["Cybersecurity", "API Security", "Cloud Security", "Threat Modeling"],
+        "company_hiring": true,
+        "company_hiring_roles": ["API Security Engineer", "Senior Backend Developer"],
+        "company_funding": "Series C — $75M raised total"
+      }
+    },
+    {
+      "dm_id": "li-dm-004",
+      "sender_profile_url": "https://linkedin.com/in/kevin-wright-freelance",
+      "sender_name": "Kevin Wright",
+      "sender_headline": "Digital Marketing Consultant | Helping brands grow online",
+      "message": "Hey! I noticed we're both in the solopreneur space. Want to do a collab on a LinkedIn Live about freelancing tips? Could be great for both our audiences. Let me know!",
+      "timestamp": "2026-02-23T14:20:00Z",
+      "is_connection": true,
+      "mutual_connections": 12,
+      "profile_data": {
+        "current_role": "Freelance Consultant",
+        "current_company": "Self-employed",
+        "company_size": "1 employee",
+        "industry": "Digital Marketing",
+        "years_experience": 6,
+        "previous_companies": ["HubSpot"],
+        "education": "University of Michigan — BA Marketing",
+        "recent_posts": [
+          "5 LinkedIn growth hacks that actually work in 2026",
+          "Just hit 10K followers! Celebrating with a free webinar on personal branding."
+        ],
+        "skills": ["LinkedIn Marketing", "Content Strategy", "SEO"],
+        "company_hiring": false,
+        "company_hiring_roles": []
+      }
+    },
+    {
+      "dm_id": "li-dm-005",
+      "sender_profile_url": "https://linkedin.com/in/fatima-al-rashid-logistiqa",
+      "sender_name": "Fatima Al-Rashid",
+      "sender_headline": "COO at LogistiQA | Transforming Middle East supply chains",
+      "message": "Salaam! I saw your talk at the API World conference last month — fantastic insights on event-driven architecture.\n\nWe're building a real-time supply chain tracking system at LogistiQA and your expertise is exactly what we need. We're a Series A startup ($8M raised) based in Dubai with clients across the GCC.\n\nWe need a technical consultant to design our event-driven backend. This is a 4-month engagement and we're ready to move fast. Can we set up a call?",
+      "timestamp": "2026-02-28T07:00:00Z",
+      "is_connection": false,
+      "mutual_connections": 0,
+      "profile_data": {
+        "current_role": "COO",
+        "current_company": "LogistiQA",
+        "company_size": "11-50 employees",
+        "industry": "Supply Chain / Logistics Tech",
+        "years_experience": 12,
+        "previous_companies": ["Amazon", "Aramex", "McKinsey"],
+        "education": "INSEAD — MBA",
+        "recent_posts": [
+          "Dubai is becoming the #1 hub for logistics tech in the Middle East. Proud to be part of the movement.",
+          "LogistiQA just onboarded our 50th enterprise client. The GCC supply chain revolution is real."
+        ],
+        "skills": ["Operations", "Supply Chain", "Strategic Planning", "Enterprise Sales"],
+        "company_hiring": true,
+        "company_hiring_roles": ["Senior Backend Engineer", "Solutions Architect"],
+        "company_funding": "Series A — $8M"
+      }
+    }
+  ],
+  "processed_leads": [
+    {
+      "lead_id": "sf-li-001",
+      "source": "linkedin",
+      "timestamp": "2026-02-26T15:30:00Z",
+      "contact": {
+        "name": "Priya Sharma",
+        "email": null,
+        "linkedin_url": "https://linkedin.com/in/priya-sharma-techfusion",
+        "company": "TechFusion",
+        "title": "CTO"
+      },
+      "raw_message": "Hey! I came across your post about microservices migration patterns and it really resonated. We're at TechFusion and going through exactly that transition right now.\n\nWe just closed our Series B ($18M) and are scaling fast — but our monolith is holding us back. Looking for someone who can come in as a fractional architect for 3-6 months to lead the migration.\n\nWould you be open to chatting this week?",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "propose",
+      "scoring_breakdown": {
+        "linkedin_default_base": 5,
+        "unprompted_dm_bonus": 2,
+        "decision_maker_bonus_ceo_cto_founder_vp": 3,
+        "referenced_specific_work_or_post": 2,
+        "company_recently_raised_funding": 2,
+        "company_hiring_in_skill_area": 2,
+        "mutual_connection_exists": 1,
+        "total_raw": 17,
+        "capped_score": 10
+      },
+      "linkedin_enrichment": {
+        "sender_seniority": "C-suite (CTO)",
+        "company_stage": "Series B ($18M)",
+        "company_size": "51-200",
+        "industry": "HR Technology",
+        "shared_connections": 4,
+        "referenced_your_content": true,
+        "hiring_in_your_area": true,
+        "recent_activity_pain_points": ["scaling engineering team", "monolith migration", "rapid growth challenges"]
+      }
+    },
+    {
+      "lead_id": "sf-li-002",
+      "source": "linkedin",
+      "timestamp": "2026-02-27T10:15:00Z",
+      "contact": {
+        "name": "Michael Torres",
+        "email": null,
+        "linkedin_url": "https://linkedin.com/in/michael-torres-eduspark",
+        "company": "EduSpark",
+        "title": "Founder & CEO"
+      },
+      "raw_message": "Hi! I've been following your content for a while. Love what you share about building robust APIs.\n\nI'm building EduSpark — a platform that connects tutors with students in underserved areas. We just got accepted into Y Combinator W26 batch and need to rebuild our MVP properly before demo day.\n\nAny chance you take on short-term projects? We'd need about 6-8 weeks of intense work.",
+      "intent_score": 9,
+      "lead_type": "hot",
+      "action": "propose",
+      "scoring_breakdown": {
+        "linkedin_default_base": 5,
+        "unprompted_dm_bonus": 2,
+        "decision_maker_bonus_ceo_cto_founder_vp": 3,
+        "referenced_specific_work_or_post": 2,
+        "company_recently_raised_funding": 2,
+        "mutual_connection_exists": 1,
+        "total_raw": 15,
+        "capped_score": 10,
+        "manual_adjustment": -1,
+        "adjustment_reason": "Very early stage (pre-seed), likely constrained budget despite YC backing"
+      },
+      "linkedin_enrichment": {
+        "sender_seniority": "C-suite (Founder/CEO)",
+        "company_stage": "Y Combinator W26 (pre-seed)",
+        "company_size": "2-10",
+        "industry": "EdTech / Social Impact",
+        "shared_connections": 1,
+        "referenced_your_content": true,
+        "hiring_in_your_area": false,
+        "recent_activity_pain_points": ["MVP rebuild needed", "demo day deadline pressure", "scaling mission-driven platform"]
+      }
+    },
+    {
+      "lead_id": "sf-li-003",
+      "source": "linkedin",
+      "timestamp": "2026-02-25T09:50:00Z",
+      "contact": {
+        "name": "Anna Kozlov",
+        "email": null,
+        "linkedin_url": "https://linkedin.com/in/anna-kozlov-securenet",
+        "company": "SecureNet",
+        "title": "VP of Engineering"
+      },
+      "raw_message": "Hi,\n\nOur mutual connection Jake Chen recommended I reach out to you. We're launching a new product line at SecureNet and need someone with deep API security expertise to audit our architecture and help us build a secure-by-design API gateway.\n\nThis would be a 3-month engagement. We need someone who can start within the next 2 weeks. Budget is approved — just need to find the right person.\n\nLet me know if you're available for a quick call.",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "propose",
+      "scoring_breakdown": {
+        "linkedin_default_base": 5,
+        "unprompted_dm_bonus": 2,
+        "decision_maker_bonus_ceo_cto_founder_vp": 3,
+        "company_hiring_in_skill_area": 2,
+        "mutual_connection_exists": 1,
+        "company_recently_raised_funding": 2,
+        "total_raw": 15,
+        "capped_score": 10
+      },
+      "linkedin_enrichment": {
+        "sender_seniority": "VP-level",
+        "company_stage": "Series C ($75M total)",
+        "company_size": "201-500",
+        "industry": "Cybersecurity",
+        "shared_connections": 2,
+        "referral_connection": "Jake Chen",
+        "referenced_your_content": false,
+        "hiring_in_your_area": true,
+        "recent_activity_pain_points": ["new product launch", "API security architecture", "rapid scaling of product line"]
+      }
+    },
+    {
+      "lead_id": "sf-li-004",
+      "source": "linkedin",
+      "timestamp": "2026-02-23T14:20:00Z",
+      "contact": {
+        "name": "Kevin Wright",
+        "email": null,
+        "linkedin_url": "https://linkedin.com/in/kevin-wright-freelance",
+        "company": "Self-employed",
+        "title": "Freelance Consultant"
+      },
+      "raw_message": "Hey! I noticed we're both in the solopreneur space. Want to do a collab on a LinkedIn Live about freelancing tips? Could be great for both our audiences. Let me know!",
+      "intent_score": 2,
+      "lead_type": "cold",
+      "action": "disqualify",
+      "scoring_breakdown": {
+        "linkedin_default_base": 5,
+        "no_business_need_detected": -3,
+        "total_raw": 2,
+        "capped_score": 2
+      },
+      "linkedin_enrichment": {
+        "sender_seniority": "Peer (freelancer)",
+        "company_stage": "N/A — self-employed",
+        "company_size": "1",
+        "industry": "Digital Marketing",
+        "shared_connections": 12,
+        "referenced_your_content": false,
+        "hiring_in_your_area": false,
+        "classification_note": "NOT A LEAD — collaboration/networking request, no business inquiry or service need"
+      }
+    },
+    {
+      "lead_id": "sf-li-005",
+      "source": "linkedin",
+      "timestamp": "2026-02-28T07:00:00Z",
+      "contact": {
+        "name": "Fatima Al-Rashid",
+        "email": null,
+        "linkedin_url": "https://linkedin.com/in/fatima-al-rashid-logistiqa",
+        "company": "LogistiQA",
+        "title": "COO"
+      },
+      "raw_message": "Salaam! I saw your talk at the API World conference last month — fantastic insights on event-driven architecture.\n\nWe're building a real-time supply chain tracking system at LogistiQA and your expertise is exactly what we need. We're a Series A startup ($8M raised) based in Dubai with clients across the GCC.\n\nWe need a technical consultant to design our event-driven backend. This is a 4-month engagement and we're ready to move fast. Can we set up a call?",
+      "intent_score": 10,
+      "lead_type": "hot",
+      "action": "propose",
+      "scoring_breakdown": {
+        "linkedin_default_base": 5,
+        "unprompted_dm_bonus": 2,
+        "decision_maker_bonus_ceo_cto_founder_vp": 3,
+        "referenced_specific_work_or_post": 2,
+        "company_recently_raised_funding": 2,
+        "company_hiring_in_skill_area": 2,
+        "total_raw": 16,
+        "capped_score": 10
+      },
+      "linkedin_enrichment": {
+        "sender_seniority": "C-suite (COO)",
+        "company_stage": "Series A ($8M)",
+        "company_size": "11-50",
+        "industry": "Supply Chain / Logistics Tech",
+        "shared_connections": 0,
+        "referenced_your_content": true,
+        "hiring_in_your_area": true,
+        "recent_activity_pain_points": ["real-time tracking system build", "event-driven architecture needs", "scaling across GCC region"]
+      }
+    }
+  ]
+}

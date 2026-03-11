@@ -1,0 +1,16 @@
+{
+  "demo_leads": [
+    {
+      "input": "Jane Smith, VP of Engineering at TechNova Inc. - jane.smith@technova.io",
+      "description": "Rich profile - tech company, recent funding, strong buying signals"
+    },
+    {
+      "input": "Chase upsell with past client Sarah Chen at DataFlow Labs",
+      "description": "Existing client - upsell scenario with prior invoice history"
+    },
+    {
+      "input": "alex.kumar@startupxyz.com reached out about consulting help",
+      "description": "Cold inbound - minimal data, tests research depth"
+    }
+  ]
+}

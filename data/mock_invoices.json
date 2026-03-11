@@ -1,0 +1,222 @@
+{
+  "leads": [
+    {
+      "name": "Sarah Chen", "company": "DataFlow Labs", "email": "sarah@dataflow.io",
+      "industry": "Data Infrastructure", "days_since_contact": 15, "status": "active", "source": "seed"
+    },
+    {
+      "name": "Marcus Rodriguez", "company": "CloudScale AI", "email": "marcus@cloudscale.ai",
+      "industry": "AI/ML Platform", "days_since_contact": 72, "status": "stale", "source": "seed"
+    },
+    {
+      "name": "Priya Patel", "company": "FinServe Pro", "email": "priya@finservepro.com",
+      "industry": "Fintech", "days_since_contact": 90, "status": "stale", "source": "seed"
+    },
+    {
+      "name": "James O'Brien", "company": "GreenTech Solutions", "email": "james@greentechsol.com",
+      "industry": "CleanTech", "days_since_contact": 5, "status": "active", "source": "seed"
+    },
+    {
+      "name": "Lisa Kim", "company": "EdPlatform Inc", "email": "lisa@edplatform.co",
+      "industry": "EdTech", "days_since_contact": 120, "status": "stale", "source": "seed"
+    },
+    {
+      "name": "Sarah Chen", "company": "BrightPath", "email": "sarah.chen@brightpath.io",
+      "industry": "SaaS / Business Analytics", "days_since_contact": 0, "status": "active",
+      "source": "gmail", "intent_score": 9, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "James Okafor", "company": "NaijaLogistics", "email": "james@naijalogistics.com",
+      "industry": "Logistics / Supply Chain", "days_since_contact": 0, "status": "active",
+      "source": "gmail", "intent_score": 7, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Emily Watson", "company": "GreenVine", "email": "emily.w@greenvine.co",
+      "industry": "AgTech / Marketplace", "days_since_contact": 0, "status": "active",
+      "source": "gmail", "intent_score": 5, "lead_type": "warm", "action": "nurture"
+    },
+    {
+      "name": "David Park", "company": "Summit Ventures", "email": "dpark@summitventures.vc",
+      "industry": "Venture Capital / Fintech", "days_since_contact": 0, "status": "active",
+      "source": "gmail", "intent_score": 10, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Maria Gonzalez", "company": "LocalBrew", "email": "maria@localbrew.com",
+      "industry": "Food & Beverage", "days_since_contact": 0, "status": "active",
+      "source": "gmail", "intent_score": 4, "lead_type": "warm", "action": "nurture"
+    },
+    {
+      "name": "Raj Patel", "company": "CloudNova", "email": "raj@cloudnova.dev",
+      "industry": "PropTech / SaaS", "days_since_contact": 0, "status": "active",
+      "source": "website", "intent_score": 10, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Aisha Mbeki", "company": "HealthPulse Africa", "email": "aisha@healthpulse.africa",
+      "industry": "HealthTech / Social Impact", "days_since_contact": 0, "status": "active",
+      "source": "website", "intent_score": 9, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Tom Bradley", "company": null, "email": "tom@bradleyfarms.com",
+      "industry": null, "days_since_contact": 0, "status": "active",
+      "source": "website", "intent_score": 1, "lead_type": "cold", "action": "disqualify"
+    },
+    {
+      "name": "Lisa Nakamura", "company": "FinEdge", "email": "lisa.nakamura@finedge.io",
+      "industry": "FinTech", "days_since_contact": 0, "status": "active",
+      "source": "website", "intent_score": 8, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Carlos Reyes", "company": "ShopFlow", "email": "carlos@shopflow.mx",
+      "industry": "E-commerce / Payments", "days_since_contact": 0, "status": "active",
+      "source": "website", "intent_score": 8, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Priya Sharma", "company": "TechFusion", "email": null,
+      "industry": "HR Technology", "days_since_contact": 0, "status": "active",
+      "source": "linkedin", "intent_score": 10, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Michael Torres", "company": "EduSpark", "email": null,
+      "industry": "EdTech / Social Impact", "days_since_contact": 0, "status": "active",
+      "source": "linkedin", "intent_score": 9, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Anna Kozlov", "company": "SecureNet", "email": null,
+      "industry": "Cybersecurity", "days_since_contact": 0, "status": "active",
+      "source": "linkedin", "intent_score": 10, "lead_type": "hot", "action": "propose"
+    },
+    {
+      "name": "Kevin Wright", "company": "Self-employed", "email": null,
+      "industry": "Digital Marketing", "days_since_contact": 0, "status": "active",
+      "source": "linkedin", "intent_score": 2, "lead_type": "cold", "action": "disqualify"
+    },
+    {
+      "name": "Fatima Al-Rashid", "company": "LogistiQA", "email": null,
+      "industry": "Supply Chain / Logistics Tech", "days_since_contact": 0, "status": "active",
+      "source": "linkedin", "intent_score": 10, "lead_type": "hot", "action": "propose"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "prop_001",
+      "lead_name": "Sarah Chen",
+      "company": "DataFlow Labs",
+      "price": 18000.0,
+      "status": "accepted",
+      "created_at": "2025-08-15"
+    },
+    {
+      "id": "prop_002",
+      "lead_name": "Marcus Rodriguez",
+      "company": "CloudScale AI",
+      "price": 24000.0,
+      "status": "accepted",
+      "created_at": "2025-06-20"
+    },
+    {
+      "id": "prop_003",
+      "lead_name": "Priya Patel",
+      "company": "FinServe Pro",
+      "price": 12000.0,
+      "status": "accepted",
+      "created_at": "2025-05-10"
+    },
+    {
+      "id": "prop_004",
+      "lead_name": "James O'Brien",
+      "company": "GreenTech Solutions",
+      "price": 8500.0,
+      "status": "sent",
+      "created_at": "2025-11-28"
+    },
+    {
+      "id": "prop_005",
+      "lead_name": "Lisa Kim",
+      "company": "EdPlatform Inc",
+      "price": 15000.0,
+      "status": "accepted",
+      "created_at": "2025-04-05"
+    },
+    {
+      "id": "prop_006",
+      "lead_name": "Tom Williams",
+      "company": "RetailAI",
+      "price": 22000.0,
+      "status": "rejected",
+      "created_at": "2025-07-18"
+    },
+    {
+      "id": "prop_007",
+      "lead_name": "Anna Mueller",
+      "company": "HealthSync",
+      "price": 30000.0,
+      "status": "accepted",
+      "created_at": "2025-09-01"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv_001",
+      "lead_name": "Sarah Chen",
+      "company": "DataFlow Labs",
+      "amount": 18000.0,
+      "status": "paid",
+      "created_at": "2025-08-20",
+      "paid_at": "2025-09-05"
+    },
+    {
+      "id": "inv_002",
+      "lead_name": "Marcus Rodriguez",
+      "company": "CloudScale AI",
+      "amount": 24000.0,
+      "status": "paid",
+      "created_at": "2025-06-25",
+      "paid_at": "2025-07-15"
+    },
+    {
+      "id": "inv_003",
+      "lead_name": "Priya Patel",
+      "company": "FinServe Pro",
+      "amount": 12000.0,
+      "status": "paid",
+      "created_at": "2025-05-15",
+      "paid_at": "2025-06-01"
+    },
+    {
+      "id": "inv_004",
+      "lead_name": "Lisa Kim",
+      "company": "EdPlatform Inc",
+      "amount": 15000.0,
+      "status": "paid",
+      "created_at": "2025-04-10",
+      "paid_at": "2025-04-28"
+    },
+    {
+      "id": "inv_005",
+      "lead_name": "Anna Mueller",
+      "company": "HealthSync",
+      "amount": 30000.0,
+      "status": "paid",
+      "created_at": "2025-09-05",
+      "paid_at": "2025-10-01"
+    },
+    {
+      "id": "inv_006",
+      "lead_name": "Sarah Chen",
+      "company": "DataFlow Labs",
+      "amount": 9500.0,
+      "status": "sent",
+      "created_at": "2025-11-15",
+      "paid_at": null
+    },
+    {
+      "id": "inv_007",
+      "lead_name": "Marcus Rodriguez",
+      "company": "CloudScale AI",
+      "amount": 12000.0,
+      "status": "overdue",
+      "created_at": "2025-10-01",
+      "paid_at": null
+    }
+  ]
+}

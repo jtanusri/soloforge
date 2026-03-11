@@ -1,0 +1,529 @@
+{
+  "description": "SoloForge Lead Router — Routes leads based on intent_score + estimated_deal_value using Routing Decision Object format",
+  "router_version": "2.0.0",
+  "generated_at": "2026-02-28T12:00:00Z",
+  "decision_rules": {
+    "PROPOSE": "intent_score >= 7 AND estimated_deal_value >= $5,000 → priority: high, SLA: respond within 30 minutes, assigned_to: proposal_agent",
+    "NURTURE": "intent_score 4-6 OR estimated_deal_value < $5,000 → priority: medium, SLA: send discovery email within 2 hours, schedule: 3-touch email sequence over 7 days, assigned_to: nurture_agent",
+    "DISQUALIFY": "intent_score < 4 OR clear mismatch (wrong industry, no budget) → priority: low, assigned_to: human_review, log reason, send polite decline if needed",
+    "UPSELL": "lead is a PAST CLIENT → skip research, go straight to Proposal Agent with upsell context, assigned_to: proposal_agent"
+  },
+  "past_clients_registry": [
+    {"name": "Sarah Chen", "company": "DataFlow Labs", "email": "sarah@dataflow.io", "lifetime_value": 27500.0, "last_invoice": "inv_006"},
+    {"name": "Marcus Rodriguez", "company": "CloudScale AI", "email": "marcus@cloudscale.ai", "lifetime_value": 36000.0, "last_invoice": "inv_007"},
+    {"name": "Priya Patel", "company": "FinServe Pro", "email": "priya@finservepro.com", "lifetime_value": 12000.0, "last_invoice": "inv_003"},
+    {"name": "Lisa Kim", "company": "EdPlatform Inc", "email": "lisa@edplatform.co", "lifetime_value": 15000.0, "last_invoice": "inv_004"},
+    {"name": "Anna Mueller", "company": "HealthSync", "email": "anna@healthsync.io", "lifetime_value": 30000.0, "last_invoice": "inv_005"}
+  ],
+  "summary": {
+    "total_leads_ingested": 19,
+    "total_leads_processed": 17,
+    "emails_ignored": 2,
+    "duplicates_detected": 0,
+    "leads_dropped": 0,
+    "leads_by_source": {
+      "gmail": 7,
+      "website": 5,
+      "linkedin": 5
+    },
+    "leads_by_action": {
+      "propose": 9,
+      "nurture": 4,
+      "disqualify": 2,
+      "upsell": 2
+    },
+    "leads_by_priority": {
+      "high": 11,
+      "medium": 4,
+      "low": 2
+    }
+  },
+  "routing_decisions": [
+    {
+      "lead_id": "sf-gmail-006",
+      "source": "gmail",
+      "contact_name": "Marcus Rodriguez",
+      "company": "CloudScale AI",
+      "intent_score": 10,
+      "estimated_deal_value": "$30,000 - $40,000",
+      "is_past_client": true,
+      "rule_matched": "PAST CLIENT detected — email matches crm record (marcus@cloudscale.ai). Skip research, route to Proposal Agent with upsell context.",
+      "routing_decision": {
+        "action": "upsell",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "PAST CLIENT — Phase 2 return. Prior: $24K ML pipeline (paid), $12K outstanding (overdue). New ask: re-architect inference API for 10x throughput. Budget $30K-$40K. SKIP RESEARCH — go straight to proposal with upsell context. Also: collect overdue $12K from inv_007."
+      },
+      "routed_at": "2026-02-27T11:21:00Z",
+      "upsell_context": {
+        "prior_engagements": [
+          {"invoice_id": "inv_002", "amount": 24000.0, "status": "paid", "description": "ML pipeline architecture"},
+          {"invoice_id": "inv_007", "amount": 12000.0, "status": "overdue", "description": "ML pipeline Phase 1.5 extension"}
+        ],
+        "total_lifetime_value": 36000.0,
+        "outstanding_balance": 12000.0,
+        "relationship_signals": "CTO said 'team loved your work' — strong advocate. Returning unprompted.",
+        "upsell_strategy": "Bundle Phase 2 proposal ($30K-$40K) with overdue balance collection. Offer 5% loyalty discount on new engagement to incentivize clearing outstanding."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-007",
+      "source": "gmail",
+      "contact_name": "Lisa Kim",
+      "company": "EdPlatform Inc",
+      "intent_score": 10,
+      "estimated_deal_value": "$40,000 - $50,000",
+      "is_past_client": true,
+      "rule_matched": "PAST CLIENT detected — email matches crm record (lisa@edplatform.co). Skip research, route to Proposal Agent with upsell context.",
+      "routing_decision": {
+        "action": "upsell",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "PAST CLIENT — major upsell. Prior: $15K assessment engine. New ask: real-time collab feature ($40K-$50K, 3-4 months). Series A closed — budget is real. SKIP RESEARCH — go straight to proposal with upsell context."
+      },
+      "routed_at": "2026-02-28T09:06:00Z",
+      "upsell_context": {
+        "prior_engagements": [
+          {"invoice_id": "inv_004", "amount": 15000.0, "status": "paid", "description": "Assessment engine build"}
+        ],
+        "total_lifetime_value": 15000.0,
+        "outstanding_balance": 0.0,
+        "relationship_signals": "VP said past work was a 'game-changer' and 'you'd be our first call'. Highest-trust returning client.",
+        "upsell_strategy": "3x upsell from $15K to $40K-$50K. Leverage strong relationship. Propose Premium package with dedicated availability. Reference assessment engine success as proof of ROI."
+      }
+    },
+    {
+      "lead_id": "sf-gmail-004",
+      "source": "gmail",
+      "contact_name": "David Park",
+      "company": "Summit Ventures",
+      "intent_score": 10,
+      "estimated_deal_value": "$5,000 - $15,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (10) >= 7 AND estimated_deal_value ($5K-$15K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "EXTREME URGENCY — Friday deadline, premium rate, VC partner. Dossier completed. Route to Proposal Agent immediately. This lead has the tightest SLA in the pipeline."
+      },
+      "routed_at": "2026-02-27T08:46:00Z",
+      "dossier_status": "completed",
+      "proposal_status": "pending"
+    },
+    {
+      "lead_id": "sf-li-001",
+      "source": "linkedin",
+      "contact_name": "Priya Sharma",
+      "company": "TechFusion",
+      "intent_score": 10,
+      "estimated_deal_value": "$40,000 - $80,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (10) >= 7 AND estimated_deal_value ($40K-$80K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "Highest-value lead in pipeline. CTO of Series B company ($18M). Fractional architect for 3-6 months. Dossier completed — route to Proposal Agent."
+      },
+      "routed_at": "2026-02-26T15:31:00Z",
+      "dossier_status": "completed",
+      "proposal_status": "pending"
+    },
+    {
+      "lead_id": "sf-li-003",
+      "source": "linkedin",
+      "contact_name": "Anna Kozlov",
+      "company": "SecureNet",
+      "intent_score": 10,
+      "estimated_deal_value": "$30,000 - $50,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (10) >= 7 AND estimated_deal_value ($30K-$50K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "Referred by Jake Chen. VP at Series C cybersecurity co. Budget approved explicitly. 3-month engagement. Dossier completed."
+      },
+      "routed_at": "2026-02-25T09:51:00Z",
+      "dossier_status": "completed",
+      "proposal_status": "pending"
+    },
+    {
+      "lead_id": "sf-li-005",
+      "source": "linkedin",
+      "contact_name": "Fatima Al-Rashid",
+      "company": "LogistiQA",
+      "intent_score": 10,
+      "estimated_deal_value": "$35,000 - $60,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (10) >= 7 AND estimated_deal_value ($35K-$60K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "Referenced API World talk. COO at Series A logistics startup. 4-month event-driven architecture engagement. Dubai-based (UTC+4). Dossier completed."
+      },
+      "routed_at": "2026-02-28T07:01:00Z",
+      "dossier_status": "completed",
+      "proposal_status": "pending"
+    },
+    {
+      "lead_id": "sf-web-001",
+      "source": "website",
+      "contact_name": "Raj Patel",
+      "company": "CloudNova",
+      "intent_score": 10,
+      "estimated_deal_value": "$40,000 - $60,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (10) >= 7 AND estimated_deal_value ($40K-$60K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "CTO stated $40K-$60K budget directly. Multi-tenant SaaS architecture. Q3 launch. Dossier completed."
+      },
+      "routed_at": "2026-02-26T13:23:00Z",
+      "dossier_status": "completed",
+      "proposal_status": "pending"
+    },
+    {
+      "lead_id": "sf-gmail-001",
+      "source": "gmail",
+      "contact_name": "Sarah Chen",
+      "company": "BrightPath",
+      "intent_score": 9,
+      "estimated_deal_value": "$15,000 - $20,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (9) >= 7 AND estimated_deal_value ($15K-$20K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "VP of Product at Series A SaaS. $15K-$20K budget stated. End-of-March deadline. Full-stack dashboard. Dossier completed."
+      },
+      "routed_at": "2026-02-25T09:15:00Z",
+      "dossier_status": "completed",
+      "proposal_status": "pending"
+    },
+    {
+      "lead_id": "sf-web-002",
+      "source": "website",
+      "contact_name": "Aisha Mbeki",
+      "company": "HealthPulse Africa",
+      "intent_score": 9,
+      "estimated_deal_value": "$25,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (9) >= 7 AND estimated_deal_value ($25K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "Grant-funded telemedicine platform. $25K budget (fixed). June deadline. Regulatory complexity (HIPAA-Kenya). Dossier in progress."
+      },
+      "routed_at": "2026-02-25T10:06:00Z",
+      "dossier_status": "in_progress",
+      "proposal_status": "waiting_for_dossier"
+    },
+    {
+      "lead_id": "sf-li-002",
+      "source": "linkedin",
+      "contact_name": "Michael Torres",
+      "company": "EduSpark",
+      "intent_score": 9,
+      "estimated_deal_value": "$8,000 - $15,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (9) >= 7 AND estimated_deal_value ($8K-$15K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "YC W26 founder. MVP rebuild for demo day. 6-8 weeks. Budget constrained (early-stage) but YC backing validates opportunity. Dossier in progress."
+      },
+      "routed_at": "2026-02-27T10:16:00Z",
+      "dossier_status": "in_progress",
+      "proposal_status": "waiting_for_dossier"
+    },
+    {
+      "lead_id": "sf-web-004",
+      "source": "website",
+      "contact_name": "Lisa Nakamura",
+      "company": "FinEdge",
+      "intent_score": 8,
+      "estimated_deal_value": "$50,000 - $100,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (8) >= 7 AND estimated_deal_value ($50K-$100K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "Head of Engineering at fintech. Python monolith-to-microservices. $2M daily transactions. 6-month engagement — highest potential LTV in pipeline after TechFusion. Dossier queued."
+      },
+      "routed_at": "2026-02-27T09:31:00Z",
+      "dossier_status": "queued",
+      "proposal_status": "waiting_for_dossier"
+    },
+    {
+      "lead_id": "sf-web-005",
+      "source": "website",
+      "contact_name": "Carlos Reyes",
+      "company": "ShopFlow",
+      "intent_score": 8,
+      "estimated_deal_value": "$10,000 - $25,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (8) >= 7 AND estimated_deal_value ($10K-$25K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "VP of Engineering. Payment gateway integration for 200+ merchant e-commerce platform. End of April deadline. Dossier queued."
+      },
+      "routed_at": "2026-02-22T12:16:00Z",
+      "dossier_status": "queued",
+      "proposal_status": "waiting_for_dossier"
+    },
+    {
+      "lead_id": "sf-gmail-002",
+      "source": "gmail",
+      "contact_name": "James Okafor",
+      "company": "NaijaLogistics",
+      "intent_score": 7,
+      "estimated_deal_value": "$10,000 - $30,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (7) >= 7 AND estimated_deal_value ($10K-$30K) >= $5,000 → PROPOSE",
+      "routing_decision": {
+        "action": "propose",
+        "priority": "high",
+        "sla": "respond within 30 minutes",
+        "assigned_to": "proposal_agent",
+        "notes": "CEO of logistics company. Supply chain visibility. Budget for Q2 (allocated but unspecified). Referral-based. Dossier queued."
+      },
+      "routed_at": "2026-02-24T14:38:00Z",
+      "dossier_status": "queued",
+      "proposal_status": "waiting_for_dossier"
+    },
+    {
+      "lead_id": "sf-gmail-003",
+      "source": "gmail",
+      "contact_name": "Emily Watson",
+      "company": "GreenVine",
+      "intent_score": 5,
+      "estimated_deal_value": "$1,500 - $2,500",
+      "is_past_client": false,
+      "rule_matched": "intent_score (5) in range 4-6 AND estimated_deal_value ($1.5K-$2.5K) < $5,000 → NURTURE",
+      "routing_decision": {
+        "action": "nurture",
+        "priority": "medium",
+        "sla": "send discovery email within 2 hours",
+        "assigned_to": "nurture_agent",
+        "notes": "Solo founder. Small scope (5-10 hrs at $250/hr = ~$1.5K-$2.5K). Under $5K threshold — nurture to build relationship. Could grow into larger architecture engagement."
+      },
+      "routed_at": "2026-02-26T11:03:00Z",
+      "nurture_schedule": {
+        "sequence_name": "founder_consulting_drip",
+        "total_touches": 3,
+        "duration_days": 7,
+        "emails": [
+          {
+            "touch": 1,
+            "send_at": "2026-02-26T13:03:00Z",
+            "subject": "Re: Your API architecture question",
+            "purpose": "Provide quick value — share a relevant blog post on API design patterns. Build trust.",
+            "status": "sent"
+          },
+          {
+            "touch": 2,
+            "send_at": "2026-03-01T10:00:00Z",
+            "subject": "A case study that might help with your marketplace",
+            "purpose": "Share a case study of a similar marketplace architecture project. Demonstrate expertise.",
+            "status": "scheduled"
+          },
+          {
+            "touch": 3,
+            "send_at": "2026-03-05T10:00:00Z",
+            "subject": "Would a 30-min architecture review help?",
+            "purpose": "Offer a free 30-min review call. Convert warm lead to paid engagement.",
+            "status": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "lead_id": "sf-gmail-005",
+      "source": "gmail",
+      "contact_name": "Maria Gonzalez",
+      "company": "LocalBrew",
+      "intent_score": 4,
+      "estimated_deal_value": "$2,000 - $4,000",
+      "is_past_client": false,
+      "rule_matched": "intent_score (4) in range 4-6 AND estimated_deal_value ($2K-$4K) < $5,000 → NURTURE",
+      "routing_decision": {
+        "action": "nurture",
+        "priority": "medium",
+        "sla": "send discovery email within 2 hours",
+        "assigned_to": "nurture_agent",
+        "notes": "Small coffee roastery. Website redesign with online store. Budget likely $2K-$4K (small business). No urgency. Nurture until ready."
+      },
+      "routed_at": "2026-02-23T16:21:00Z",
+      "nurture_schedule": {
+        "sequence_name": "small_business_website_drip",
+        "total_touches": 3,
+        "duration_days": 7,
+        "emails": [
+          {
+            "touch": 1,
+            "send_at": "2026-02-23T18:21:00Z",
+            "subject": "Thanks for reaching out about your website!",
+            "purpose": "Acknowledge inquiry. Share portfolio of similar small business sites with online stores.",
+            "status": "sent"
+          },
+          {
+            "touch": 2,
+            "send_at": "2026-02-26T10:00:00Z",
+            "subject": "3 things every small business website needs in 2026",
+            "purpose": "Educational content. Position as expert. Include call-to-action for free consultation.",
+            "status": "sent"
+          },
+          {
+            "touch": 3,
+            "send_at": "2026-03-02T10:00:00Z",
+            "subject": "Ready to chat about your new website?",
+            "purpose": "Soft check-in. Offer free 15-min consultation to discuss scope and pricing.",
+            "status": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "lead_id": "sf-web-003",
+      "source": "website",
+      "contact_name": "Tom Bradley",
+      "company": null,
+      "intent_score": 1,
+      "estimated_deal_value": null,
+      "is_past_client": false,
+      "rule_matched": "intent_score (1) < 4 AND clear mismatch (no company, no budget, no specific need) → DISQUALIFY",
+      "routing_decision": {
+        "action": "disqualify",
+        "priority": "low",
+        "sla": null,
+        "assigned_to": "human_review",
+        "notes": "Vague message: 'Just looking around. Might need a website someday.' No company, no industry, no budget, no specific need. Tagged for potential future re-engagement. No polite decline needed — message too vague to warrant response."
+      },
+      "routed_at": "2026-02-24T17:46:00Z",
+      "disqualify_reason": "intent_score below threshold (1 < 4). No identifiable business need, company, or budget signal.",
+      "tag": "cold_browsing_no_intent"
+    },
+    {
+      "lead_id": "sf-li-004",
+      "source": "linkedin",
+      "contact_name": "Kevin Wright",
+      "company": "Self-employed",
+      "intent_score": 2,
+      "estimated_deal_value": "$0",
+      "is_past_client": false,
+      "rule_matched": "intent_score (2) < 4 AND clear mismatch (no business need — collaboration request, wrong industry) → DISQUALIFY",
+      "routing_decision": {
+        "action": "disqualify",
+        "priority": "low",
+        "sla": null,
+        "assigned_to": "human_review",
+        "notes": "Not a business lead — collaboration/networking request for LinkedIn Live. Digital marketing consultant. No service need, no revenue potential. Send polite decline: 'Thanks for the collab idea! I'm focused on client work right now but will keep it in mind.'"
+      },
+      "routed_at": "2026-02-23T14:21:00Z",
+      "disqualify_reason": "No business need detected. Collaboration request (LinkedIn Live), not a service inquiry. Wrong industry (marketing, not tech). Zero revenue potential.",
+      "tag": "networking_not_lead",
+      "polite_decline": true
+    }
+  ],
+  "ignored_messages": [
+    {
+      "email_id": "msg-gmail-004",
+      "from": "no-reply@techcrunch.com",
+      "reason": "Newsletter — TechCrunch Daily Digest. Automated sender, no business inquiry."
+    },
+    {
+      "email_id": "msg-gmail-007",
+      "from": "noreply@github.com",
+      "reason": "Automated notification — GitHub security alert. Not a lead."
+    }
+  ],
+  "pipeline_health": {
+    "oldest_unprocessed_lead": null,
+    "average_routing_time_seconds": 32,
+    "sla_compliance": {
+      "propose_within_30min": {"total": 9, "on_time": 9, "breached": 0, "compliance_rate": 1.0},
+      "nurture_within_2hr": {"total": 4, "on_time": 4, "breached": 0, "compliance_rate": 1.0},
+      "upsell_within_30min": {"total": 2, "on_time": 2, "breached": 0, "compliance_rate": 1.0}
+    },
+    "leads_by_stage": {
+      "dossier_completed": 6,
+      "dossier_in_progress": 2,
+      "dossier_queued": 3,
+      "dossier_skipped_upsell": 2,
+      "nurture_active": 4,
+      "disqualified": 2
+    },
+    "total_estimated_pipeline_value": "$310,500 - $525,500",
+    "pipeline_value_breakdown": {
+      "propose_pipeline": "$199,000 - $355,000",
+      "upsell_pipeline": "$70,000 - $90,000",
+      "nurture_pipeline": "$3,500 - $6,500",
+      "disqualified": "$0"
+    },
+    "top_priority_leads": [
+      {
+        "lead_id": "sf-gmail-006",
+        "contact": "Marcus Rodriguez (CloudScale AI)",
+        "action": "upsell",
+        "reason": "PAST CLIENT returning. $30K-$40K Phase 2 + $12K overdue collection. Skip research.",
+        "estimated_value": "$42,000 - $52,000",
+        "sla_deadline": "2026-02-27T11:51:00Z"
+      },
+      {
+        "lead_id": "sf-gmail-007",
+        "contact": "Lisa Kim (EdPlatform Inc)",
+        "action": "upsell",
+        "reason": "PAST CLIENT returning. 3x upsell from $15K to $40K-$50K. Series A closed. Highest-trust client.",
+        "estimated_value": "$40,000 - $50,000",
+        "sla_deadline": "2026-02-28T09:36:00Z"
+      },
+      {
+        "lead_id": "sf-gmail-004",
+        "contact": "David Park (Summit Ventures)",
+        "action": "propose",
+        "reason": "EXTREME URGENCY — Friday deadline, premium rate, VC partner",
+        "estimated_value": "$5,000 - $15,000",
+        "sla_deadline": "2026-02-27T09:16:00Z"
+      },
+      {
+        "lead_id": "sf-li-001",
+        "contact": "Priya Sharma (TechFusion)",
+        "action": "propose",
+        "reason": "Highest new-business value. Series B CTO, fractional architect, 3-6 months.",
+        "estimated_value": "$40,000 - $80,000",
+        "sla_deadline": "2026-02-26T16:01:00Z"
+      },
+      {
+        "lead_id": "sf-web-004",
+        "contact": "Lisa Nakamura (FinEdge)",
+        "action": "propose",
+        "reason": "Highest single-engagement value. 6-month monolith migration, $2M daily transactions.",
+        "estimated_value": "$50,000 - $100,000",
+        "sla_deadline": "2026-02-27T10:01:00Z"
+      }
+    ]
+  }
+}
