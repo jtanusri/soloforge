@@ -7,17 +7,17 @@ from pydantic import Field
 class SoloForgeSettings(BaseSettings):
     # LLM
     anthropic_api_key: str = Field(
-        default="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"
+        default="ANTHROPIC_KEY"
     )
     llm_model: str = Field(default="anthropic/claude-sonnet-4-20250514")
     llm_temperature: float = Field(default=0.7)
     llm_max_tokens: int = Field(default=4096)
 
     # Composio
-    composio_api_key: str = Field(default="ak_CTDAMam8qlXjk_SSqiTR")
+    composio_api_key: str = Field(default="COMPOSIO_KEY")
 
     # Skyfire (payments + invoicing)
-    skyfire_api_key: str = Field(default="96d95b30-bd42-41c0-8c4c-1cee8db20e58")
+    skyfire_api_key: str = Field(default="SKYFIRE_KEY")
     skyfire_environment: str = Field(default="sandbox")
     skyfire_budget_cap: float = Field(default=10.0)
 
